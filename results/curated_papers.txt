@@ -1,0 +1,131 @@
+A Comprehensive Survey of Contamination Detection Methods in Large Language Models
+A Little Leak Will Sink a Great Ship: Survey of Transparency for Large Language Models from Start to Finish
+A Prior-Aware Metric for Efficiently Distinguishing Memorization from Generalization in Large Language Models
+A Survey on Data Contamination for Large Language Models
+A Taxonomy for Data Contamination in Large Language Models
+AdEval: Alignment-based Dynamic Evaluation to Mitigate Data Contamination in Large Language Models
+Addressing Data Leakage in HumanEval using Combinatorial Test Design
+An Open Source Data Contamination Report for Large Language Models
+AntiLeakBench: Preventing Data Contamination by Automatically Constructing Benchmarks with Updated Real-World Knowledge
+Are Large Language Models Memorizing Bug Benchmarks?
+Are Large Language Models Truly Smarter Than Humans?
+Assessing and Mitigating Data Memorization Risks in Fine-Tuned Large Language Models
+Automating Dataset Updates Towards Reliable and Timely Evaluation of Large Language Models
+Avoiding common machine learning pitfalls
+BenchBench: Benchmarking Automated Benchmark Generation
+Benchmark Data Contamination of Large Language Models: A Survey
+Benchmark Inflation: Revealing LLM Performance Gaps Using Retro-Holdouts
+Benchmark Leakage Trap: Can We Trust LLM-based Recommendation?
+Benchmarking Benchmark Leakage in Large Language Models
+Beyond Accuracy: Evaluating and Explaining the Capability Boundaries of Large Language Models in Syntax-Preserving Code Translation
+Beyond Known Facts: Generating Unseen Temporal Knowledge to Address Data Contamination in LLM Evaluation
+Beyond Next Token Probabilities: Learnable, Fast Detection of Hallucinations and Data Contamination on LLM Output Distributions
+Beyond Traditional Benchmarks: Analyzing Behaviors of Open LLMs on Data-to-Text Generation
+Breaking the Silence: the Threats of Using LLMs in Software Engineering
+C$^2$LEVA: Toward Comprehensive and Contamination-Free Language Model Evaluation
+CAP: Data Contamination Detection via Consistency Amplification
+CLEAN-EVAL: Clean Evaluation on Contaminated Large Language Models
+Can LLMs Learn New Concepts Incrementally without Forgetting?
+Can Large Language Models Derive New Knowledge? A Dynamic Benchmark for Biological Knowledge Discovery
+CodeCleaner: Mitigating Data Contamination for LLM Benchmarking
+CodeMorph: Mitigating Data Leakage in Large Language Model Assessment
+ComplexCodeEval: A Benchmark for Evaluating Large Code Models on More Complex Code
+ConDefects: A New Dataset to Address the Data Leakage Concern for LLM-based Fault Localization and Program Repair
+ConStat: Performance-Based Contamination Detection in Large Language Models
+Contamination Means Overestimation? A Fine-Grained Empirical Study in Code Intelligence
+Contamination Report for Multilingual Benchmarks
+CoreEval: Automatically Building Contamination-Resilient Datasets with Real-World Knowledge toward Reliable LLM Evaluation
+Cross-Context Verification: Hierarchical Detection of Benchmark Contamination through Session-Isolated Analysis
+DVD: A Robust Method for Detecting Variant Contamination in Large Language Model Evaluation
+Data Contamination Calibration for Black-box LLMs
+Data Contamination Can Cross Language Barriers
+Data Contamination Quiz: A Tool to Detect and Estimate Contamination in Large Language Models
+Data Contamination Through the Lens of Time
+DatedGPT: Preventing Lookahead Bias in Large Language Models with Time-Aware Pretraining
+DebugBench: Evaluating Debugging Capability of Large Language Models
+Detecting Data Contamination from Reinforcement Learning Post-training for Large Language Models
+Detecting Data Contamination in LLMs via In-Context Learning
+Detection of Large Language Model Contamination with Tabular Data
+DevBench: A Realistic, Developer-Informed Benchmark for Code Generation Models
+Does Data Contamination Detection Work (Well) for LLMs? A Survey and Evaluation on Detection Assumptions
+Don't Make Your LLM an Evaluation Benchmark Cheater
+Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination
+Efficient and Private: Memorisation under differentially private parameter-efficient fine-tuning in language models
+Emergent LLM behaviors are observationally equivalent to data leakage
+EsoLang-Bench: Evaluating Genuine Reasoning in Large Language Models via Esoteric Programming Languages
+Estimating Contamination via Perplexity: Quantifying Memorisation in Language Model Evaluation
+Evaluating Large Language Models for Generalization and Robustness via Data Compression
+Evaluation data contamination in LLMs: how do we measure it and (when) does it matter?
+Exploring Approaches for Detecting Memorization of Recommender System Data in Large Language Models
+FreeEval: A Modular Framework for Trustworthy and Efficient Evaluation of Large Language Models
+From Unfamiliar to Familiar: Detecting Pre-training Data via Gradient Deviations in Large Language Models
+Generalization or Memorization: Data Contamination and Trustworthy Evaluation for Large Language Models
+How Contaminated Is Your Benchmark? Measuring Dataset Leakage in Large Language Models with Kernel Divergence
+How Much Can We Forget about Data Contamination?
+Identifying Pre-training Data in LLMs: A Neuron Activation-Based Detection Framework
+Importance Sampling is All You Need: Predict LLM's performance on new benchmark by reusing existing benchmark
+Inference-Time Decontamination: Reusing Leaked Benchmarks for Large Language Model Evaluation
+Information-Guided Identification of Training Data Imprint in (Proprietary) Large Language Models
+Investigating Data Contamination for Pre-training Language Models
+Investigating Data Contamination in Modern Benchmarks for Large Language Models
+Investigating the Impact of Data Contamination of Large Language Models in Text-to-SQL Translation
+Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents
+Is Your LLM Outdated? A Deep Look at Temporal Generalization
+LNE-Blocking: An Efficient Framework for Contamination Mitigation Evaluation on Large Language Models
+Large Language Models Could Be Rote Learners
+Large Language Models are Zero-Shot Next Location Predictors
+Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs
+LiveBench: A Challenging, Contamination-Limited LLM Benchmark
+LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code
+MEGAVERSE: Benchmarking Large Language Models Across Languages, Modalities, Models and Tasks
+MMLU-CF: A Contamination-free Multi-task Language Understanding Benchmark
+MT-Eval: A Multi-Turn Capabilities Evaluation Benchmark for Large Language Models
+MemGuard-Alpha: Limits of Membership Inference for Detecting and Filtering Memorization-Contaminated Signals in LLM-Based Financial Forecasting
+Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models
+NLP Evaluation in trouble: On the Need to Measure LLM Data Contamination for each Benchmark
+Narrowing the Complexity Gap in the Evaluation of Large Language Models
+None of the Others: a General Technique to Distinguish Reasoning from Memorization in Multiple-Choice LLM Evaluation Benchmarks
+Obscuring Data Contamination Through Translation: Evidence from Arabic Corpora
+On Inter-Dataset Code Duplication and Data Leakage in Large Language Models
+On Leakage of Code Generation Evaluation Datasets
+Preference Leakage: A Contamination Problem in LLM-as-a-judge
+Pretraining Data Exposure in Large Language Models: A Survey of Membership Inference, Data Contamination, and Security Implications
+Probing Language Models for Pre-training Data Detection
+Proving Test Set Contamination in Black Box Language Models
+Quantifying Contamination in Evaluating Code Generation Capabilities of Language Models
+Quantifying Data Contamination in Psychometric Evaluations of LLMs
+Quantifying Memorization Advantage in Code LLMs
+Quantifying and Analyzing Entity-level Memorization in Large Language Models
+Reasoned or Rapid code? Unveiling the strengths and limits of DeepSeek for Solidity development
+Reasoning Multimodal Large Language Model: Data Contamination and Dynamic Evaluation
+Reasoning or Memorization? Unreliable Results of Reinforcement Learning Due to Data Contamination
+Recent Advances in Large Langauge Model Benchmarks against Data Contamination: From Static to Dynamic Evaluation
+Rethinking Benchmark and Contamination for Language Models with Rephrased Samples
+Retracing the Past: LLMs Emit Training Data When They Get Lost
+SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research
+Search-Time Data Contamination
+Silicon Bureaucracy and AI Test-Oriented Education: Contamination Sensitivity and Score Confidence in LLM Benchmarks
+Simulating Training Data Leakage in Multiple-Choice Benchmarks for LLM Evaluation
+Soft Contamination Means Benchmarks Test Shallow Generalization
+StructEval: Deepen and Broaden Large Language Model Assessment via Structured Evaluation
+Task Contamination: Language Models May Not Be Few-Shot Anymore
+The Emperor's New Clothes in Benchmarking? A Rigorous Examination of Mitigation Strategies for LLM Benchmark Data Contamination
+The Fault in our Stars: Quality Assessment of Code Generation Benchmarks
+The Heap: A Contamination-Free Multilingual Code Dataset for Evaluating Large Language Models
+The Impact of Post-training on Data Contamination
+The Vulnerability of Language Model Benchmarks: Do They Accurately Reflect True LLM Performance?
+ThinkBench: Dynamic Out-of-Distribution Evaluation for Robust LLM Reasoning
+Towards Contamination Resistant Benchmarks
+Towards Data Contamination Detection for Modern Large Language Models: Limitations, Inconsistencies, and Oracle Challenges
+Towards Multiple References Era -- Addressing Data Leakage and Limited Reference Diversity in NLG Evaluation
+Traces of Memorisation in Large Language Models for Code
+Train Once, Answer All: Many Pretraining Experiments for the Cost of One
+Training on the Benchmark Is Not All You Need
+Training on the Test Model: Contamination in Ranking Distillation
+Training on the Test Task Confounds Evaluation and Emergence
+TripleFact: Defending Data Contamination in the Evaluation of LLM-driven Fake News Detection
+Understanding the Effect of Noise in LLM Training Data with Algorithmic Chains of Thought
+Unveiling the Spectrum of Data Contamination in Language Models: A Survey from Detection to Remediation
+VeriContaminated: Assessing LLM-Driven Verilog Coding for Data Contamination
+When Benchmarks Leak: Inference-Time Decontamination for LLMs
+When datasets deceive: Exposing overlap in smart contract vulnerability detection
