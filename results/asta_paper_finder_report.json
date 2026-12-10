@@ -1,0 +1,2665 @@
+{
+  "papers": [
+    {
+      "title": "Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs",
+      "authors": [
+        {
+          "name": "Simone Balloccu",
+          "id": "40917675"
+        },
+        {
+          "name": "Patrícia Schmidtová",
+          "id": "2065780715"
+        },
+        {
+          "name": "Mateusz Lango",
+          "id": "11538960"
+        },
+        {
+          "name": "Ondrej Dusek",
+          "id": "2544049"
+        }
+      ],
+      "year": 2024,
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "score": 0.9941488696847718,
+      "abstract": "Natural Language Processing (NLP) research is increasingly focusing on the use of Large Language Models (LLMs), with some of the most popular ones being either fully or partially closed-source. The lack of access to model details, especially regarding training data, has repeatedly raised concerns about data contamination among researchers. Several attempts have been made to address this issue, but they are limited to anecdotal evidence and trial and error. Additionally, they overlook the problem of indirect data leaking, where modelsare iteratively improved by using data coming from users. In this work, we conduct the first systematic analysis of work using OpenAI’s GPT-3.5 and GPT-4, the most prominently used LLMs today, in the context of data contamination. By analysing 255 papers and considering OpenAI’s data usage policy, we extensively document the amount of data leaked to these models during the first year after the model’s release. We report that these models have been globally exposed to ∼4.7M samples from 263 benchmarks. At the same time, we document a number of evaluation malpractices emerging in the reviewed papers, such as unfair or missing baseline comparisons and reproducibility issues. We release our results as a collaborative project on https://leak-llm.github.io/, where other researchers can contribute to our efforts.",
+      "corpusId": 267499939,
+      "url": "https://www.aclanthology.org/2024.eacl-long.5.pdf"
+    },
+    {
+      "title": "Generalization or Memorization: Data Contamination and Trustworthy Evaluation for Large Language Models",
+      "authors": [
+        {
+          "name": "Yihong Dong",
+          "id": "26845858"
+        },
+        {
+          "name": "Xue Jiang",
+          "id": "2199808863"
+        },
+        {
+          "name": "Huan-Yu Liu",
+          "id": "2279435524"
+        },
+        {
+          "name": "Zhi Jin",
+          "id": "2152843753"
+        },
+        {
+          "name": "Bin Gu",
+          "id": "2239099348"
+        },
+        {
+          "name": "Meng-Fei Yang",
+          "id": "2239271667"
+        },
+        {
+          "name": "Ge Li",
+          "id": "2254313986"
+        }
+      ],
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "score": 0.9926193781442539,
+      "abstract": "Recent statements about the impressive capabilities of large language models (LLMs) are usually supported by evaluating on open-access benchmarks. Considering the vast size and wide-ranging sources of LLMs' training data, it could explicitly or implicitly include test data, leading to LLMs being more susceptible to data contamination. However, due to the opacity of training data, the black-box access of models, and the rapid growth of synthetic training data, detecting and mitigating data contamination for LLMs faces significant challenges. In this paper, we propose CDD, which stands for Contamination Detection via output Distribution for LLMs. CDD necessitates only the sampled texts to detect data contamination, by identifying the peakedness of LLM's output distribution. To mitigate the impact of data contamination in evaluation, we also present TED: Trustworthy Evaluation via output Distribution, based on the correction of LLM's output distribution. To facilitate this study, we introduce two benchmarks, i.e., DetCon and ComiEval, for data contamination detection and contamination mitigation evaluation tasks. Extensive experimental results show that CDD achieves the average relative improvements of 21.8\\%-30.2\\% over other contamination detection approaches in terms of Accuracy, F1 Score, and AUC metrics, and can effectively detect implicit contamination. TED substantially mitigates performance improvements up to 66.9\\% attributed to data contamination across various contamination setups. In real-world applications, we reveal that ChatGPT exhibits a high potential to suffer from data contamination on HumanEval benchmark.",
+      "corpusId": 267938621,
+      "url": "https://arxiv.org/pdf/2402.15938.pdf"
+    },
+    {
+      "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+      "authors": [
+        {
+          "name": "Colin White",
+          "id": "2263465506"
+        },
+        {
+          "name": "Samuel Dooley",
+          "id": "2315128608"
+        },
+        {
+          "name": "Manley Roberts",
+          "id": "2179329459"
+        },
+        {
+          "name": "Arka Pal",
+          "id": "2284763248"
+        },
+        {
+          "name": "Benjamin Feuer",
+          "id": "2507261045"
+        },
+        {
+          "name": "Siddhartha Jain",
+          "id": "2307560471"
+        },
+        {
+          "name": "Ravid Shwartz-Ziv",
+          "id": "1411405900"
+        },
+        {
+          "name": "Neel Jain",
+          "id": "2204647912"
+        },
+        {
+          "name": "K. Saifullah",
+          "id": "2203810783"
+        },
+        {
+          "name": "Sreemanti Dey",
+          "id": "2356552876"
+        },
+        {
+          "name": "Shubh-Agrawal",
+          "id": "2356551053"
+        },
+        {
+          "name": "S. Sandha",
+          "id": "2353239"
+        },
+        {
+          "name": "Siddartha V. Naidu",
+          "id": "2060450397"
+        },
+        {
+          "name": "Chinmay Hegde",
+          "id": "2262216898"
+        },
+        {
+          "name": "Yann LeCun",
+          "id": "1688882"
+        },
+        {
+          "name": "Tom Goldstein",
+          "id": "2306981546"
+        },
+        {
+          "name": "Willie Neiswanger",
+          "id": "2934259"
+        },
+        {
+          "name": "Micah Goldblum",
+          "id": "121592562"
+        }
+      ],
+      "year": 2024,
+      "venue": "International Conference on Learning Representations",
+      "score": 0.9917549656241824,
+      "abstract": "Test set contamination, wherein test data from a benchmark ends up in a newer model's training set, is a well-documented obstacle for fair LLM evaluation and can quickly render benchmarks obsolete. To mitigate this, many recent benchmarks crowdsource new prompts and evaluations from human or LLM judges; however, these can introduce significant biases, and break down when scoring hard questions. In this work, we introduce a new benchmark for LLMs designed to be resistant to both test set contamination and the pitfalls of LLM judging and human crowdsourcing. We release LiveBench, the first benchmark that (1) contains frequently-updated questions from recent information sources, (2) scores answers automatically according to objective ground-truth values, and (3) contains a wide variety of challenging tasks, spanning math, coding, reasoning, language, instruction following, and data analysis. To achieve this, LiveBench contains questions that are based on recently-released math competitions, arXiv papers, news articles, and datasets, and it contains harder, contamination-limited versions of tasks from previous benchmarks such as Big-Bench Hard, AMPS, and IFEval. We evaluate many prominent closed-source models, as well as dozens of open-source models ranging from 0.5B to 405B in size. LiveBench is difficult, with top models achieving below 70% accuracy. We release all questions, code, and model answers. Questions are added and updated on a monthly basis, and we release new tasks and harder versions of tasks over time so that LiveBench can distinguish between the capabilities of LLMs as they improve in the future. We welcome community engagement and collaboration for expanding the benchmark tasks and models.",
+      "corpusId": 277955704,
+      "url": "https://arxiv.org/pdf/2406.19314.pdf"
+    },
+    {
+      "title": "Benchmark Data Contamination of Large Language Models: A Survey",
+      "authors": [
+        {
+          "name": "Cheng Xu",
+          "id": "2153079650"
+        },
+        {
+          "name": "Shu-Hao Guan",
+          "id": "2304954016"
+        },
+        {
+          "name": "Derek Greene",
+          "id": "2304952028"
+        },
+        {
+          "name": "Mohand-Tahar Kechadi",
+          "id": "2266906186"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.9916031641404243,
+      "abstract": "The rapid development of Large Language Models (LLMs) like GPT-4, Claude-3, and Gemini has transformed the field of natural language processing. However, it has also resulted in a significant issue known as Benchmark Data Contamination (BDC). This occurs when language models inadvertently incorporate evaluation benchmark information from their training data, leading to inaccurate or unreliable performance during the evaluation phase of the process. This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks. The paper also examines challenges and future directions in mitigating BDC risks, highlighting the complexity of the issue and the need for innovative solutions to ensure the reliability of LLM evaluation in real-world applications.",
+      "corpusId": 270285708,
+      "url": "https://arxiv.org/pdf/2406.04244.pdf"
+    },
+    {
+      "title": "Investigating Data Contamination for Pre-training Language Models",
+      "authors": [
+        {
+          "name": "Minhao Jiang",
+          "id": "2800541"
+        },
+        {
+          "name": "Ken-Zi-Yu Liu",
+          "id": "2298016051"
+        },
+        {
+          "name": "Ming Zhong",
+          "id": "1606040932"
+        },
+        {
+          "name": "Rylan Schaeffer",
+          "id": "1749176844"
+        },
+        {
+          "name": "Si-Ru Ouyang",
+          "id": "2260339714"
+        },
+        {
+          "name": "Jia-Wei Han",
+          "id": "2259869648"
+        },
+        {
+          "name": "O. Koyejo",
+          "id": "143812875"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.9896981548560756,
+      "abstract": "Language models pre-trained on web-scale corpora demonstrate impressive capabilities on diverse downstream tasks. However, there is increasing concern whether such capabilities might arise from evaluation datasets being included in the pre-training corpus -- a phenomenon known as \\textit{data contamination} -- in a manner that artificially increases performance. There has been little understanding of how this potential contamination might influence LMs' performance on downstream tasks. In this paper, we explore the impact of data contamination at the pre-training stage by pre-training a series of GPT-2 models \\textit{from scratch}. We highlight the effect of both text contamination (\\textit{i.e.}\\ input text of the evaluation samples) and ground-truth contamination (\\textit{i.e.}\\ the prompts asked on the input and the desired outputs) from evaluation data. We also investigate the effects of repeating contamination for various downstream tasks. Additionally, we examine the prevailing n-gram-based definitions of contamination within current LLM reports, pinpointing their limitations and inadequacy. Our findings offer new insights into data contamination's effects on language model capabilities and underscore the need for independent, comprehensive contamination assessments in LLM studies.",
+      "corpusId": 266933004,
+      "url": "https://arxiv.org/pdf/2401.06059.pdf"
+    },
+    {
+      "title": "NLP Evaluation in trouble: On the Need to Measure LLM Data Contamination for each Benchmark",
+      "authors": [
+        {
+          "name": "Oscar Sainz",
+          "id": "1724648481"
+        },
+        {
+          "name": "Jon Ander Campos",
+          "id": "1602998334"
+        },
+        {
+          "name": "Iker García-Ferrero",
+          "id": "1453724884"
+        },
+        {
+          "name": "Julen Etxaniz",
+          "id": "2226458991"
+        },
+        {
+          "name": "Oier López de Lacalle",
+          "id": "2251043402"
+        },
+        {
+          "name": "Eneko Agirre",
+          "id": "2064112151"
+        }
+      ],
+      "year": 2023,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9892661777110799,
+      "abstract": "In this position paper, we argue that the classical evaluation on Natural Language Processing (NLP) tasks using annotated benchmarks is in trouble. The worst kind of data contamination happens when a Large Language Model (LLM) is trained on the test split of a benchmark, and then evaluated in the same benchmark. The extent of the problem is unknown, as it is not straightforward to measure. Contamination causes an overestimation of the performance of a contaminated model in a target benchmark and associated task with respect to their non-contaminated counterparts. The consequences can be very harmful, with wrong scientific conclusions being published while other correct ones are discarded. This position paper defines different levels of data contamination and argues for a community effort, including the development of automatic and semi-automatic measures to detect when data from a benchmark was exposed to a model, and suggestions for flagging papers with conclusions that are compromised by data contamination.",
+      "corpusId": 264555419,
+      "url": "https://arxiv.org/pdf/2310.18018.pdf"
+    },
+    {
+      "title": "Benchmarking Benchmark Leakage in Large Language Models",
+      "authors": [
+        {
+          "name": "Rui-Jie Xu",
+          "id": "2299105285"
+        },
+        {
+          "name": "Zengzhi Wang",
+          "id": "3196852"
+        },
+        {
+          "name": "Run-Ze Fan",
+          "id": "1657674644"
+        },
+        {
+          "name": "Pengfei Liu",
+          "id": "2276753486"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.9889733828292946,
+      "abstract": "Amid the expanding use of pre-training data, the phenomenon of benchmark dataset leakage has become increasingly prominent, exacerbated by opaque training processes and the often undisclosed inclusion of supervised data in contemporary Large Language Models (LLMs). This issue skews benchmark effectiveness and fosters potentially unfair comparisons, impeding the field's healthy development. To address this, we introduce a detection pipeline utilizing Perplexity and N-gram accuracy, two simple and scalable metrics that gauge a model's prediction precision on benchmark, to identify potential data leakages. By analyzing 31 LLMs under the context of mathematical reasoning, we reveal substantial instances of training even test set misuse, resulting in potentially unfair comparisons. These findings prompt us to offer several recommendations regarding model documentation, benchmark setup, and future evaluations. Notably, we propose the\"Benchmark Transparency Card\"to encourage clear documentation of benchmark utilization, promoting transparency and healthy developments of LLMs. we have made our leaderboard, pipeline implementation, and model predictions publicly available, fostering future research.",
+      "corpusId": 269448637,
+      "url": "https://arxiv.org/pdf/2404.18824.pdf"
+    },
+    {
+      "title": "Proving Test Set Contamination in Black Box Language Models",
+      "authors": [
+        {
+          "name": "Yonatan Oren",
+          "id": "153163779"
+        },
+        {
+          "name": "Nicole Meister",
+          "id": "2267493916"
+        },
+        {
+          "name": "Niladri S. Chatterji",
+          "id": "22193324"
+        },
+        {
+          "name": "Faisal Ladhak",
+          "id": "8759332"
+        },
+        {
+          "name": "Tatsunori B. Hashimoto",
+          "id": "2244446164"
+        }
+      ],
+      "year": 2023,
+      "venue": "International Conference on Learning Representations",
+      "score": 0.98822444172874,
+      "abstract": "Large language models are trained on vast amounts of internet data, prompting concerns and speculation that they have memorized public benchmarks. Going from speculation to proof of contamination is challenging, as the pretraining data used by proprietary models are often not publicly accessible. We show that it is possible to provide provable guarantees of test set contamination in language models without access to pretraining data or model weights. Our approach leverages the fact that when there is no data contamination, all orderings of an exchangeable benchmark should be equally likely. In contrast, the tendency for language models to memorize example order means that a contaminated language model will find certain canonical orderings to be much more likely than others. Our test flags potential contamination whenever the likelihood of a canonically ordered benchmark dataset is significantly higher than the likelihood after shuffling the examples. We demonstrate that our procedure is sensitive enough to reliably prove test set contamination in challenging situations, including models as small as 1.4 billion parameters, on small test sets of only 1000 examples, and datasets that appear only a few times in the pretraining corpus. Using our test, we audit five popular publicly accessible language models for test set contamination and find little evidence for pervasive contamination.",
+      "corpusId": 264490730,
+      "url": "https://arxiv.org/pdf/2310.17623.pdf"
+    },
+    {
+      "title": "Time Travel in LLMs: Tracing Data Contamination in Large Language Models",
+      "authors": [
+        {
+          "name": "Shahriar Golchin",
+          "id": "65754049"
+        },
+        {
+          "name": "M. Surdeanu",
+          "id": "1760868"
+        }
+      ],
+      "year": 2023,
+      "venue": "International Conference on Learning Representations",
+      "score": 0.9880465133703549,
+      "abstract": "Data contamination, i.e., the presence of test data from downstream tasks in the training data of large language models (LLMs), is a potential major issue in measuring LLMs' real effectiveness on other tasks. We propose a straightforward yet effective method for identifying data contamination within LLMs. At its core, our approach starts by identifying potential contamination at the instance level; using this information, our approach then assesses wider contamination at the partition level. To estimate contamination of individual instances, we employ\"guided instruction:\"a prompt consisting of the dataset name, partition type, and the random-length initial segment of a reference instance, asking the LLM to complete it. An instance is flagged as contaminated if the LLM's output either exactly or nearly matches the latter segment of the reference. To understand if an entire partition is contaminated, we propose two ideas. The first idea marks a dataset partition as contaminated if the average overlap score with the reference instances (as measured by ROUGE-L or BLEURT) is statistically significantly better with the completions from guided instruction compared to a\"general instruction\"that does not include the dataset and partition name. The second idea marks a dataset partition as contaminated if a classifier based on GPT-4 with few-shot in-context learning prompt marks multiple generated completions as exact/near-exact matches of the corresponding reference instances. Our best method achieves an accuracy between 92% and 100% in detecting if an LLM is contaminated with seven datasets, containing train and test/validation partitions, when contrasted with manual evaluation by human experts. Further, our findings indicate that GPT-4 is contaminated with AG News, WNLI, and XSum datasets.",
+      "corpusId": 260925501,
+      "url": "https://arxiv.org/pdf/2308.08493.pdf"
+    },
+    {
+      "title": "Investigating Data Contamination in Modern Benchmarks for Large Language Models",
+      "authors": [
+        {
+          "name": "Chunyuan Deng",
+          "id": "2266840268"
+        },
+        {
+          "name": "Yilun Zhao",
+          "id": "46316984"
+        },
+        {
+          "name": "Xiangru Tang",
+          "id": "47274259"
+        },
+        {
+          "name": "M. Gerstein",
+          "id": "2201323142"
+        },
+        {
+          "name": "Arman Cohan",
+          "id": "2266838179"
+        }
+      ],
+      "year": 2023,
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "score": 0.9879022303740523,
+      "abstract": "Recent observations have underscored a disparity between the inflated benchmark scores and the actual performance of LLMs, raising concerns about potential contamination of evaluation benchmarks. This issue is especially critical for closed-source models and certain open-source models where training data transparency is lacking. In this paper we study data contamination by proposing two methods tailored for both open-source and proprietary LLMs. We first introduce a retrieval-based system to explore potential overlaps between evaluation benchmarks and pretraining corpora. We further present a novel investigation protocol named Testset Slot Guessing (TS-Guessing), applicable to both open and proprietary models. This approach entails masking a wrong answer in a multiple-choice question and prompting the model to fill in the gap. Additionally, it involves obscuring an unlikely word in an evaluation example and asking the model to produce it. We find that certain commercial LLMs could surprisingly guess the missing option in various test sets. Specifically, in the MMLU benchmark, ChatGPT and GPT-4 demonstrated an exact match rate of 52% and 57%, respectively, in guessing the missing options in benchmark test data. We hope these results underscore the need for more robust evaluation methodologies and benchmarks in the field.",
+      "corpusId": 265220695,
+      "url": "https://www.aclanthology.org/2024.naacl-long.482.pdf"
+    },
+    {
+      "title": "Don't Make Your LLM an Evaluation Benchmark Cheater",
+      "authors": [
+        {
+          "name": "Kun Zhou",
+          "id": "2265383494"
+        },
+        {
+          "name": "Yutao Zhu",
+          "id": "1900406"
+        },
+        {
+          "name": "Zhi-Peng Chen",
+          "id": "2256558402"
+        },
+        {
+          "name": "Wen-Tong Chen",
+          "id": "2265461972"
+        },
+        {
+          "name": "W. Zhao",
+          "id": "2257376413"
+        },
+        {
+          "name": "Xu Chen",
+          "id": "2265519430"
+        },
+        {
+          "name": "Yankai Lin",
+          "id": "2257310922"
+        },
+        {
+          "name": "Ji-Rong Wen",
+          "id": "2186578511"
+        },
+        {
+          "name": "Jia-Wei Han",
+          "id": "2161986932"
+        }
+      ],
+      "year": 2023,
+      "venue": "arXiv.org",
+      "score": 0.986733374892576,
+      "abstract": "Large language models~(LLMs) have greatly advanced the frontiers of artificial intelligence, attaining remarkable improvement in model capacity. To assess the model performance, a typical approach is to construct evaluation benchmarks for measuring the ability level of LLMs in different aspects. Despite that a number of high-quality benchmarks have been released, the concerns about the appropriate use of these benchmarks and the fair comparison of different models are increasingly growing. Considering these concerns, in this paper, we discuss the potential risk and impact of inappropriately using evaluation benchmarks and misleadingly interpreting the evaluation results. Specially, we focus on a special issue that would lead to inappropriate evaluation, \\ie \\emph{benchmark leakage}, referring that the data related to evaluation sets is occasionally used for model training. This phenomenon now becomes more common since pre-training data is often prepared ahead of model test. We conduct extensive experiments to study the effect of benchmark leverage, and find that it can dramatically boost the evaluation results, which would finally lead to an unreliable assessment of model performance. To improve the use of existing evaluation benchmarks, we finally present several guidelines for both LLM developers and benchmark maintainers. We hope this work can draw attention to appropriate training and evaluation of LLMs.",
+      "corpusId": 265019021,
+      "url": "https://arxiv.org/pdf/2311.01964.pdf"
+    },
+    {
+      "title": "Task Contamination: Language Models May Not Be Few-Shot Anymore",
+      "authors": [
+        {
+          "name": "Changmao Li",
+          "id": "13334616"
+        },
+        {
+          "name": "Jeffrey Flanigan",
+          "id": "2273066958"
+        }
+      ],
+      "year": 2023,
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "score": 0.9866164672567831,
+      "abstract": "Large language models (LLMs) offer impressive performance in various zero-shot and few-shot tasks. However, their success in zero-shot or few-shot settings may be affected by task contamination, a potential limitation that has not been thoroughly examined. This paper investigates how zero-shot and few-shot performance of LLMs has changed chronologically over datasets released over time, and over LLMs released over time. Utilizing GPT-3 series models and several other recent open-sourced LLMs, and controlling for dataset difficulty, we find that datasets released prior to the LLM training data creation date perform surprisingly better than datasets released post the LLM training data creation date. This strongly indicates that, for many LLMs, there exists task contamination on zero-shot and few-shot evaluation for datasets prior to the LLMs' training data creation date. Additionally, we utilize training data inspection, training data extraction, and a membership inference attack, which reveal further evidence of task contamination. Importantly, we find that for tasks with no possibility of task contamination, LLMs rarely demonstrate statistically significant improvements over simple majority baselines, in both zero and few-shot settings.",
+      "corpusId": 266573740,
+      "url": "https://arxiv.org/pdf/2312.16337.pdf"
+    },
+    {
+      "title": "Rethinking Benchmark and Contamination for Language Models with Rephrased Samples",
+      "authors": [
+        {
+          "name": "Shuo Yang",
+          "id": "2265546903"
+        },
+        {
+          "name": "Wei-Lin Chiang",
+          "id": "2537924"
+        },
+        {
+          "name": "Lian-Min Zheng",
+          "id": "2149970173"
+        },
+        {
+          "name": "Joseph E. Gonzalez",
+          "id": "2254681613"
+        },
+        {
+          "name": "Ion Stoica",
+          "id": "2055174324"
+        }
+      ],
+      "year": 2023,
+      "venue": "arXiv.org",
+      "score": 0.9846200565993516,
+      "abstract": "Large language models are increasingly trained on all the data ever produced by humans. Many have raised concerns about the trustworthiness of public benchmarks due to potential contamination in pre-training or fine-tuning datasets. While most data decontamination efforts apply string matching (e.g., n-gram overlap) to remove benchmark data, we show that these methods are insufficient, and simple variations of test data (e.g., paraphrasing, translation) can easily bypass these decontamination measures. Furthermore, we demonstrate that if such variation of test data is not eliminated, a 13B model can easily overfit a test benchmark and achieve drastically high performance, on par with GPT-4. We validate such observations in widely used benchmarks such as MMLU, GSK8k, and HumanEval. To address this growing risk, we propose a stronger LLM-based decontamination method and apply it to widely used pre-training and fine-tuning datasets, revealing significant previously unknown test overlap. For example, in pre-training sets such as RedPajama-Data-1T and StarCoder-Data, we identified that 8-18\\% of the HumanEval benchmark overlaps. Interestingly, we also find such contamination in synthetic dataset generated by GPT-3.5/4, suggesting a potential risk of unintentional contamination. We urge the community to adopt stronger decontamination approaches when using public benchmarks. Moreover, we call for the community to actively develop fresh one-time exams to evaluate models accurately. Our decontamination tool is publicly available at https://github.com/lm-sys/llm-decontaminator.",
+      "corpusId": 265050721,
+      "url": "https://arxiv.org/pdf/2311.04850.pdf"
+    },
+    {
+      "title": "A Systematic Survey and Critical Review on Evaluating Large Language Models: Challenges, Limitations, and Recommendations",
+      "authors": [
+        {
+          "name": "Md Tahmid Rahman Laskar",
+          "id": "46437970"
+        },
+        {
+          "name": "Sawsan Alqahtani",
+          "id": "23644119"
+        },
+        {
+          "name": "M Saiful Bari",
+          "id": "31773000"
+        },
+        {
+          "name": "Mizanur Rahman",
+          "id": "2218664824"
+        },
+        {
+          "name": "Mohammad Abdullah Matin Khan",
+          "id": "2210837993"
+        },
+        {
+          "name": "Haidar Khan",
+          "id": "2310418723"
+        },
+        {
+          "name": "Israt Jahan",
+          "id": "2216718110"
+        },
+        {
+          "name": "Amran Bhuiyan",
+          "id": "2284375773"
+        },
+        {
+          "name": "Chee-Wei Tan",
+          "id": "2327700732"
+        },
+        {
+          "name": "Md. Rizwan Parvez",
+          "id": "3405393"
+        },
+        {
+          "name": "Enamul Hoque",
+          "id": "2939577"
+        },
+        {
+          "name": "Shafiq R. Joty",
+          "id": "2708940"
+        },
+        {
+          "name": "J. Huang",
+          "id": "2249204838"
+        }
+      ],
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9827357578526343,
+      "abstract": "Large Language Models (LLMs) have recently gained significant attention due to their remarkable capabilities in performing diverse tasks across various domains. However, a thorough evaluation of these models is crucial before deploying them in real-world applications to ensure they produce reliable performance. Despite the well-established importance of evaluating LLMs in the community, the complexity of the evaluation process has led to varied evaluation setups, causing inconsistencies in findings and interpretations. To address this, we systematically review the primary challenges and limitations causing these inconsistencies and unreliable evaluations in various steps of LLM evaluation. Based on our critical review, we present our perspectives and recommendations to ensure LLM evaluations are reproducible, reliable, and robust.",
+      "corpusId": 271038835,
+      "url": "https://www.aclanthology.org/2024.emnlp-main.764.pdf"
+    },
+    {
+      "title": "Unveiling the Spectrum of Data Contamination in Language Models: A Survey from Detection to Remediation",
+      "authors": [
+        {
+          "name": "Chunyuan Deng",
+          "id": "2266840268"
+        },
+        {
+          "name": "Yilun Zhao",
+          "id": "46316984"
+        },
+        {
+          "name": "Yuzhao Heng",
+          "id": "2218445870"
+        },
+        {
+          "name": "Yitong Li",
+          "id": "2292026253"
+        },
+        {
+          "name": "Jiannan Cao",
+          "id": "2307915970"
+        },
+        {
+          "name": "Xiangru Tang",
+          "id": "47274259"
+        },
+        {
+          "name": "Arman Cohan",
+          "id": "2266838179"
+        }
+      ],
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "score": 0.9825526395165225,
+      "abstract": "Data contamination has garnered increased attention in the era of large language models (LLMs) due to the reliance on extensive internet-derived training corpora. The issue of training corpus overlap with evaluation benchmarks--referred to as contamination--has been the focus of significant recent research. This body of work aims to identify contamination, understand its impacts, and explore mitigation strategies from diverse perspectives. However, comprehensive studies that provide a clear pathway from foundational concepts to advanced insights are lacking in this nascent field. Therefore, we present a comprehensive survey in the field of data contamination, laying out the key issues, methodologies, and findings to date, and highlighting areas in need of further research and development. In particular, we begin by examining the effects of data contamination across various stages and forms. We then provide a detailed analysis of current contamination detection methods, categorizing them to highlight their focus, assumptions, strengths, and limitations. We also discuss mitigation strategies, offering a clear guide for future research. This survey serves as a succinct overview of the most recent advancements in data contamination research, providing a straightforward guide for the benefit of future research endeavors.",
+      "corpusId": 270688744,
+      "url": "https://arxiv.org/pdf/2406.14644.pdf"
+    },
+    {
+      "title": "A Survey on Data Contamination for Large Language Models",
+      "authors": [
+        {
+          "name": "Yu-Xing Cheng",
+          "id": "2280875270"
+        },
+        {
+          "name": "Yi Chang",
+          "id": "2281762754"
+        },
+        {
+          "name": "Yuan Wu",
+          "id": "2280899184"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9815313858760071,
+      "abstract": "Recent advancements in Large Language Models (LLMs) have demonstrated significant progress in various areas, such as text generation and code synthesis. However, the reliability of performance evaluation has come under scrutiny due to data contamination-the unintended overlap between training and test datasets. This overlap has the potential to artificially inflate model performance, as LLMs are typically trained on extensive datasets scraped from publicly available sources. These datasets often inadvertently overlap with the benchmarks used for evaluation, leading to an overestimation of the models' true generalization capabilities. In this paper, we first examine the definition and impacts of data contamination. Secondly, we review methods for contamination-free evaluation, focusing on three strategies: data updating-based methods, data rewriting-based methods, and prevention-based methods. Specifically, we highlight dynamic benchmarks and LLM-driven evaluation methods. Finally, we categorize contamination detecting methods based on model information dependency: white-Box, gray-Box, and black-Box detection approaches. Our survey highlights the requirements for more rigorous evaluation protocols and proposes future directions for addressing data contamination challenges.",
+      "corpusId": 276482755,
+      "url": "https://arxiv.org/pdf/2502.14425.pdf"
+    },
+    {
+      "title": "ConStat: Performance-Based Contamination Detection in Large Language Models",
+      "authors": [
+        {
+          "name": "Jasper Dekoninck",
+          "id": "2268310707"
+        },
+        {
+          "name": "Mark Niklas Müller",
+          "id": "2116235329"
+        },
+        {
+          "name": "Martin T. Vechev",
+          "id": "1736447"
+        }
+      ],
+      "year": 2024,
+      "venue": "Neural Information Processing Systems",
+      "score": 0.9801914867882836,
+      "abstract": "Public benchmarks play an essential role in the evaluation of large language models. However, data contamination can lead to inflated performance, rendering them unreliable for model comparison. It is therefore crucial to detect contamination and estimate its impact on measured performance. Unfortunately, existing detection methods can be easily evaded and fail to quantify contamination. To overcome these limitations, we propose a novel definition of contamination as artificially inflated and non-generalizing benchmark performance instead of the inclusion of benchmark samples in the training data. This perspective enables us to detect any model with inflated performance, i.e., performance that does not generalize to rephrased samples, synthetic samples from the same distribution, or different benchmarks for the same task. Based on this insight, we develop ConStat, a statistical method that reliably detects and quantifies contamination by comparing performance between a primary and reference benchmark relative to a set of reference models. We demonstrate the effectiveness of ConStat in an extensive evaluation of diverse model architectures, benchmarks, and contamination scenarios and find high levels of contamination in multiple popular models including Mistral, Llama, Yi, and the top-3 Open LLM Leaderboard models.",
+      "corpusId": 270063170,
+      "url": "https://arxiv.org/pdf/2405.16281.pdf"
+    },
+    {
+      "title": "An Open-Source Data Contamination Report for Large Language Models",
+      "authors": [
+        {
+          "name": "Yucheng Li",
+          "id": "1527099159"
+        },
+        {
+          "name": "Yun-Hao Guo",
+          "id": "2396124536"
+        },
+        {
+          "name": "Frank Guerin",
+          "id": "2256992961"
+        },
+        {
+          "name": "Cheng-Hua Lin",
+          "id": "2275288757"
+        }
+      ],
+      "year": 2023,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9799506308714153,
+      "abstract": "Data contamination in model evaluation has become increasingly prevalent with the growing popularity of large language models. It allows models to\"cheat\"via memorisation instead of displaying true capabilities. Therefore, contamination analysis has become an crucial part of reliable model evaluation to validate results. However, existing contamination analysis is usually conducted internally by large language model developers and often lacks transparency and completeness. This paper presents an extensive data contamination report for over 15 popular large language models across six popular multiple-choice QA benchmarks. We also introduce an open-source pipeline that enables the community to perform contamination analysis on customised data and models. Our experiments reveal varying contamination levels ranging from 1\\% to 45\\% across benchmarks, with the contamination degree increasing rapidly over time. Performance analysis of large language models indicates that data contamination does not necessarily lead to increased model metrics: while significant accuracy boosts of up to 14\\% and 7\\% are observed on contaminated C-Eval and Hellaswag benchmarks, only a minimal increase is noted on contaminated MMLU. We also find larger models seem able to gain more advantages than smaller models on contaminated test sets.",
+      "corpusId": 266359062,
+      "url": "https://arxiv.org/pdf/2310.17589.pdf"
+    },
+    {
+      "title": "Data Contamination Quiz: A Tool to Detect and Estimate Contamination in Large Language Models",
+      "authors": [
+        {
+          "name": "Shahriar Golchin",
+          "id": "65754049"
+        },
+        {
+          "name": "M. Surdeanu",
+          "id": "1760868"
+        }
+      ],
+      "year": 2023,
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "score": 0.9789179983648368,
+      "abstract": "\n We propose the Data Contamination Quiz (DCQ), a simple and effective approach to detect data contamination in large language models (LLMs) and estimate the amount of it. Specifically, we frame data contamination detection as a series of multiple-choice questions, devising a quiz format wherein three perturbed versions of each instance, subsampled from a specific dataset partition, are created. These changes only include word-level perturbations. The generated perturbations, along with the original dataset instance, form the options in the DCQ, with an extra option accommodating the selection of none of the provided options. Given that the only distinguishing signal among the options is the exact wording with respect to the original dataset instance, an LLM, when tasked with identifying the original dataset instance, gravitates towards selecting the original one if it has been exposed to it. While accounting for positional biases in LLMs, the quiz performance reveals the contamination level for the tested model with the dataset partition to which the quiz pertains. Applied to various datasets and LLMs, under controlled and uncontrolled contamination, our findings—while fully lacking access to training data and model parameters—suggest that DCQ achieves state-of-the-art results and uncovers greater contamination levels through memorization compared to existing methods. Also, it proficiently bypasses more safety filters, especially those set to avoid generating copyrighted content.1",
+      "corpusId": 265128736,
+      "url": "https://arxiv.org/pdf/2311.06233.pdf"
+    },
+    {
+      "title": "Are Your LLMs Capable of Stable Reasoning?",
+      "authors": [
+        {
+          "name": "Jun-Nan Liu",
+          "id": "2335818645"
+        },
+        {
+          "name": "Hongwei Liu",
+          "id": "2261249592"
+        },
+        {
+          "name": "Linchen Xiao",
+          "id": "2337074912"
+        },
+        {
+          "name": "Zi-Yi Wang",
+          "id": "2283815372"
+        },
+        {
+          "name": "Kui-Kun Liu",
+          "id": "2029335061"
+        },
+        {
+          "name": "Song-Yang Gao",
+          "id": "2335827751"
+        },
+        {
+          "name": "Wen-Wei Zhang",
+          "id": "2266359401"
+        },
+        {
+          "name": "Song-Yang Zhang",
+          "id": "2266356137"
+        },
+        {
+          "name": "Kai Chen",
+          "id": "2310858301"
+        }
+      ],
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "score": 0.9778518389953672,
+      "abstract": "The rapid advancement of large language models (LLMs) has shown remarkable progress in complex reasoning tasks. However, a significant disparity exists between benchmark performances and real-world applications. We attribute this gap primarily to current evaluation protocols and metrics, which inadequately capture the full spectrum of LLM capabilities, especially in complex reasoning tasks where both accuracy and consistency are essential. In this paper, we introduce G-Pass@$k$, a novel evaluation metric that continuously assesses model performance across multiple sampling attempts, quantifying both the model's performance potential and its stability. Through extensive experiments on various public and newly constructed benchmarks, we employ G-Pass@$k$ in conjunction with state-of-the-art large language models to provide comprehensive insights into their potential capabilities and operational consistency. Our findings reveal a significant opportunity to enhance the realistic reasoning abilities of LLMs, underscoring the necessity for more robust evaluation metrics.",
+      "corpusId": 274788883,
+      "url": "https://arxiv.org/pdf/2412.13147.pdf"
+    },
+    {
+      "title": "Training on the Benchmark Is Not All You Need",
+      "authors": [
+        {
+          "name": "Shi-Wen Ni",
+          "id": "2266469238"
+        },
+        {
+          "name": "Xiangtao Kong",
+          "id": "2281795647"
+        },
+        {
+          "name": "Cheng-Ming Li",
+          "id": "2145534529"
+        },
+        {
+          "name": "Xi-Ping Hu",
+          "id": "2266696336"
+        },
+        {
+          "name": "Rui-Feng Xu",
+          "id": "2266809482"
+        },
+        {
+          "name": "Jia Zhu",
+          "id": "50077416"
+        },
+        {
+          "name": "Min Yang",
+          "id": "2261787430"
+        }
+      ],
+      "year": 2024,
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "score": 0.9777895042550556,
+      "abstract": "The success of Large Language Models (LLMs) relies heavily on the huge amount of pre-training data learned in the pre-training phase. The opacity of the pre-training process and the training data causes the results of many benchmark tests to become unreliable. If any model has been trained on a benchmark test set, it can seriously hinder the health of the field. In order to automate and efficiently test the capabilities of large language models, numerous mainstream benchmarks adopt a multiple-choice format. As the swapping of the contents of multiple-choice options does not affect the meaning of the question itself, we propose a simple and effective data leakage detection method based on this property. Specifically, we shuffle the contents of the options in the data to generate the corresponding derived data sets, and then detect data leakage based on the model's log probability distribution over the derived data sets. If there is a maximum and outlier in the set of log probabilities, it indicates that the data is leaked. Our method is able to work under gray-box conditions without access to model training data or weights, effectively identifying data leakage from benchmark test sets in model pre-training data, including both normal scenarios and complex scenarios where options may have been shuffled intentionally or unintentionally. Through experiments based on two LLMs and benchmark designs, we demonstrate the effectiveness of our method. In addition, we evaluate the degree of data leakage of 35 mainstream open-source LLMs on four benchmark datasets and give a ranking of the leaked LLMs for each benchmark, and we find that the Qwen family of LLMs has the highest degree of data leakage.",
+      "corpusId": 272367930,
+      "url": "https://arxiv.org/pdf/2409.01790.pdf"
+    },
+    {
+      "title": "Benchmarking Large Language Models Under Data Contamination: A Survey from Static to Dynamic Evaluation",
+      "authors": [
+        {
+          "name": "Si-Min Chen",
+          "id": "2347695427"
+        },
+        {
+          "name": "Yiming Chen",
+          "id": "2188651547"
+        },
+        {
+          "name": "Ze-Xin Li",
+          "id": "2374478896"
+        },
+        {
+          "name": "Yi-Fan Jiang",
+          "id": "2482876993"
+        },
+        {
+          "name": "Zhong-Wei Wan",
+          "id": "2347120431"
+        },
+        {
+          "name": "Yixin He",
+          "id": "2347348468"
+        },
+        {
+          "name": "De-Zhi Ran",
+          "id": "2038503437"
+        },
+        {
+          "name": "Tianle Gu",
+          "id": "2347092305"
+        },
+        {
+          "name": "Haizhou Li",
+          "id": "2271398110"
+        },
+        {
+          "name": "Tao Xie",
+          "id": "2275614592"
+        },
+        {
+          "name": "Baishakhi Ray",
+          "id": "2347039050"
+        }
+      ],
+      "year": 2025,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9774870287884838,
+      "abstract": ",",
+      "corpusId": 282906361,
+      "url": "https://pdfs.semanticscholar.org/26fa/b0408cc1bc5fa9543230dddf5d31ac319e4d.pdf"
+    },
+    {
+      "title": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+      "authors": [
+        {
+          "name": "Nishanth Chandran",
+          "id": "1767573"
+        },
+        {
+          "name": "Sunayana Sitaram",
+          "id": "2256989615"
+        },
+        {
+          "name": "Divya Gupta",
+          "id": "2273748290"
+        },
+        {
+          "name": "Rahul Sharma",
+          "id": "2111335402"
+        },
+        {
+          "name": "Kashish Mittal",
+          "id": "2265495029"
+        },
+        {
+          "name": "Manohar Swaminathan",
+          "id": "30576065"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.9773861622781784,
+      "abstract": "Benchmarking is the de-facto standard for evaluating LLMs, due to its speed, replicability and low cost. However, recent work has pointed out that the majority of the open source benchmarks available today have been contaminated or leaked into LLMs, meaning that LLMs have access to test data during pretraining and/or fine-tuning. This raises serious concerns about the validity of benchmarking studies conducted so far and the future of evaluation using benchmarks. To solve this problem, we propose Private Benchmarking, a solution where test datasets are kept private and models are evaluated without revealing the test data to the model. We describe various scenarios (depending on the trust placed on model owners or dataset owners), and present solutions to avoid data contamination using private benchmarking. For scenarios where the model weights need to be kept private, we describe solutions from confidential computing and cryptography that can aid in private benchmarking. We build an end-to-end system, TRUCE, that enables such private benchmarking showing that the overheads introduced to protect models and benchmark are negligible (in the case of confidential computing) and tractable (when cryptographic security is required). Finally, we also discuss solutions to the problem of benchmark dataset auditing, to ensure that private benchmarks are of sufficiently high quality.",
+      "corpusId": 268201479,
+      "url": "https://arxiv.org/pdf/2403.00393.pdf"
+    },
+    {
+      "title": "The Emperor's New Clothes in Benchmarking? A Rigorous Examination of Mitigation Strategies for LLM Benchmark Data Contamination",
+      "authors": [
+        {
+          "name": "Yi-Fan Sun",
+          "id": "2256179004"
+        },
+        {
+          "name": "Hanru Wang",
+          "id": "2276765112"
+        },
+        {
+          "name": "Dong-Bai Li",
+          "id": "2319217568"
+        },
+        {
+          "name": "Ganghui Wang",
+          "id": "2318471548"
+        },
+        {
+          "name": "Huan Zhang",
+          "id": "2332446768"
+        }
+      ],
+      "year": 2025,
+      "venue": "International Conference on Machine Learning",
+      "score": 0.9761422036983427,
+      "abstract": "Benchmark Data Contamination (BDC)-the inclusion of benchmark testing samples in the training set-has raised increasing concerns in Large Language Model (LLM) evaluation, leading to falsely inflated performance estimates and undermining evaluation reliability. To address this, researchers have proposed various mitigation strategies to update existing benchmarks, including modifying original questions or generating new ones based on them. However, a rigorous examination of the effectiveness of these mitigation strategies remains lacking. In this paper, we design a systematic and controlled pipeline along with two novel metrics-fidelity and contamination resistance-to provide a fine-grained and comprehensive assessment of existing BDC mitigation strategies. Previous assessment methods, such as accuracy drop and accuracy matching, focus solely on aggregate accuracy, often leading to incomplete or misleading conclusions. Our metrics address this limitation by emphasizing question-level evaluation result matching. Extensive experiments with 10 LLMs, 5 benchmarks, 20 BDC mitigation strategies, and 2 contamination scenarios reveal that no existing strategy significantly improves resistance over the vanilla case (i.e., no benchmark update) across all benchmarks, and none effectively balances fidelity and contamination resistance. These findings underscore the urgent need for designing more effective BDC mitigation strategies. Our code repository is available at https://github.com/ASTRAL-Group/BDC_mitigation_assessment.",
+      "corpusId": 277150897,
+      "url": "https://arxiv.org/pdf/2503.16402.pdf"
+    },
+    {
+      "title": "Inference-Time Decontamination: Reusing Leaked Benchmarks for Large Language Model Evaluation",
+      "authors": [
+        {
+          "name": "Qin Zhu",
+          "id": "2307992515"
+        },
+        {
+          "name": "Qinyuan Cheng",
+          "id": "1834133"
+        },
+        {
+          "name": "Run-Yu Peng",
+          "id": "2286883177"
+        },
+        {
+          "name": "Xiaonan Li",
+          "id": "50080067"
+        },
+        {
+          "name": "Rui-Kang Peng",
+          "id": "2503117023"
+        },
+        {
+          "name": "Tengxiao Liu",
+          "id": "2136108329"
+        },
+        {
+          "name": "Xi-Peng Qiu",
+          "id": "2282972251"
+        },
+        {
+          "name": "Xuan-Jing Huang",
+          "id": "2284750473"
+        }
+      ],
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9759808031384143,
+      "abstract": "The training process of large language models (LLMs) often involves varying degrees of test data contamination. Although current LLMs are achieving increasingly better performance on various benchmarks, their performance in practical applications does not always match their benchmark results. Leakage of benchmarks can prevent the accurate assessment of LLMs' true performance. However, constructing new benchmarks is costly, labor-intensive and still carries the risk of leakage. Therefore, in this paper, we ask the question, Can we reuse these leaked benchmarks for LLM evaluation? We propose Inference-Time Decontamination (ITD) to address this issue by detecting and rewriting leaked samples without altering their difficulties. ITD can mitigate performance inflation caused by memorizing leaked benchmarks. Our proof-of-concept experiments demonstrate that ITD reduces inflated accuracy by 22.9% on GSM8K and 19.0% on MMLU. On MMLU, using Inference-time Decontamination can lead to a decrease in the results of Phi3 and Mistral by 6.7% and 3.6% respectively. We hope that ITD can provide more truthful evaluation results for large language models.",
+      "corpusId": 270619707,
+      "url": "https://arxiv.org/pdf/2406.13990.pdf"
+    },
+    {
+      "title": "Does Data Contamination Detection Work (Well) for LLMs? A Survey and Evaluation on Detection Assumptions",
+      "authors": [
+        {
+          "name": "Yujuan Fu",
+          "id": "2294828739"
+        },
+        {
+          "name": "Özlem Uzuner",
+          "id": "1723337"
+        },
+        {
+          "name": "Meliha Yetisgen-Yildiz",
+          "id": "1398215463"
+        },
+        {
+          "name": "Fei Xia",
+          "id": "2294363357"
+        }
+      ],
+      "year": 2024,
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "score": 0.9757226654085117,
+      "abstract": "Large language models (LLMs) have demonstrated great performance across various benchmarks, showing potential as general-purpose task solvers. However, as LLMs are typically trained on vast amounts of data, a significant concern in their evaluation is data contamination, where overlap between training data and evaluation datasets inflates performance assessments. Multiple approaches have been developed to identify data contamination. These approaches rely on specific assumptions that may not hold universally across different settings. To bridge this gap, we systematically review 50 papers on data contamination detection, categorize the underlying assumptions, and assess whether they have been rigorously validated. We identify and analyze eight categories of assumptions and test three of them as case studies. Our case studies focus on detecting direct, instance-level data contamination, which is also referred to as Membership Inference Attacks (MIA). Our analysis reveals that MIA approaches based on these three assumptions can have similar performance to random guessing, on datasets used in LLM pretraining, suggesting that current LLMs might learn data distributions rather than memorizing individual instances. Meanwhile, MIA can easily fail when there are data distribution shifts between the seen and unseen instances.",
+      "corpusId": 273549214,
+      "url": "https://arxiv.org/pdf/2410.18966.pdf"
+    },
+    {
+      "title": "Data Contamination Report from the 2024 CONDA Shared Task",
+      "authors": [
+        {
+          "name": "Oscar Sainz",
+          "id": "1724648481"
+        },
+        {
+          "name": "Iker García-Ferrero",
+          "id": "2188741720"
+        },
+        {
+          "name": "Alon Jacovi",
+          "id": "41016275"
+        },
+        {
+          "name": "Jon Ander Campos",
+          "id": "2531563943"
+        },
+        {
+          "name": "Yanai Elazar",
+          "id": "51131518"
+        },
+        {
+          "name": "Eneko Agirre",
+          "id": "2064112151"
+        },
+        {
+          "name": "Yoav Goldberg",
+          "id": "79775260"
+        },
+        {
+          "name": "Wei-Lin Chen",
+          "id": "2314071818"
+        },
+        {
+          "name": "Jenny Chim",
+          "id": "2164872258"
+        },
+        {
+          "name": "Leshem Choshen",
+          "id": "41019330"
+        },
+        {
+          "name": "Luca D'Amico-Wong",
+          "id": "2187300148"
+        },
+        {
+          "name": "Melissa Dell",
+          "id": "2253743659"
+        },
+        {
+          "name": "Run-Ze Fan",
+          "id": "1657674644"
+        },
+        {
+          "name": "Shahriar Golchin",
+          "id": "65754049"
+        },
+        {
+          "name": "Yucheng Li",
+          "id": "1527099159"
+        },
+        {
+          "name": "Pengfei Liu",
+          "id": "2276753486"
+        },
+        {
+          "name": "Bhavish Pahwa",
+          "id": "1419460631"
+        },
+        {
+          "name": "Ameya Prabhu",
+          "id": "2311885852"
+        },
+        {
+          "name": "Suryansh Sharma",
+          "id": "2361559070"
+        },
+        {
+          "name": "Emily Silcock",
+          "id": "2187300621"
+        },
+        {
+          "name": "Kateryna Solonko",
+          "id": "2313920498"
+        },
+        {
+          "name": "David Stap",
+          "id": "1689466093"
+        },
+        {
+          "name": "M. Surdeanu",
+          "id": "1760868"
+        },
+        {
+          "name": "Yu-Min Tseng",
+          "id": "2304446881"
+        },
+        {
+          "name": "Vishaal Udandarao",
+          "id": "114284760"
+        },
+        {
+          "name": "Zengzhi Wang",
+          "id": "2314107075"
+        },
+        {
+          "name": "Rui-Jie Xu",
+          "id": "2299105285"
+        },
+        {
+          "name": "Jing-Li Yang",
+          "id": "2337486549"
+        }
+      ],
+      "year": 2024,
+      "venue": "CONDA",
+      "score": 0.9753555775093194,
+      "abstract": "The 1st Workshop on Data Contamination (CONDA 2024) focuses on all relevant aspects of data contamination in natural language processing, where data contamination is understood as situations where evaluation data is included in pre-training corpora used to train large scale models, compromising evaluation results. The workshop fostered a shared task to collect evidence on data contamination in current available datasets and models. The goal of the shared task and associated database is to assist the community in understanding the extent of the problem and to assist researchers in avoiding reporting evaluation results on known contaminated resources. The shared task provides a structured, centralized public database for the collection of contamination evidence, open to contributions from the community via GitHub pool requests. This first compilation paper is based on 566 reported entries over 91 contaminated sources from a total of 23 contributors. The details of the individual contamination events are available in the platform. The platform continues to be online, open to contributions from the community.",
+      "corpusId": 271571641,
+      "url": "https://www.aclanthology.org/2024.conda-1.4.pdf"
+    },
+    {
+      "title": "On Leakage of Code Generation Evaluation Datasets",
+      "authors": [
+        {
+          "name": "A. Matton",
+          "id": "123342343"
+        },
+        {
+          "name": "Tom Sherborne",
+          "id": "20662387"
+        },
+        {
+          "name": "Dennis Aumiller",
+          "id": "2310609708"
+        },
+        {
+          "name": "Elena Tommasone",
+          "id": "2310607479"
+        },
+        {
+          "name": "Milad Alizadeh",
+          "id": "2522169"
+        },
+        {
+          "name": "Jing-Yi He",
+          "id": "2310796811"
+        },
+        {
+          "name": "Raymond Ma",
+          "id": "2311423763"
+        },
+        {
+          "name": "Maxime Voisin",
+          "id": "2310609552"
+        },
+        {
+          "name": "Ellen Gilsenan-McMahon",
+          "id": "2310609315"
+        },
+        {
+          "name": "Matthias Gallé",
+          "id": "2310607471"
+        }
+      ],
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9749976043904844,
+      "abstract": "In this paper, we consider contamination by code generation test sets, in particular in their use in modern large language models. We discuss three possible sources of such contamination and show findings supporting each of them: (i) direct data leakage, (ii) indirect data leakage through the use of synthetic data and (iii) overfitting to evaluation sets during model selection. To address this, we release Less Basic Python Problems (LBPP): an uncontaminated new benchmark of 161 prompts with their associated Python solutions. LBPP is released at https://huggingface.co/datasets/CohereForAI/lbpp .",
+      "corpusId": 271088757,
+      "url": "https://arxiv.org/pdf/2407.07565.pdf"
+    },
+    {
+      "title": "Preference Leakage: A Contamination Problem in LLM-as-a-judge",
+      "authors": [
+        {
+          "name": "Dawei Li",
+          "id": "2161635474"
+        },
+        {
+          "name": "Ren-Liang Sun",
+          "id": "2344419674"
+        },
+        {
+          "name": "Yue Huang",
+          "id": "2324070910"
+        },
+        {
+          "name": "Ming Zhong",
+          "id": "2316709408"
+        },
+        {
+          "name": "Bohan Jiang",
+          "id": "2036355404"
+        },
+        {
+          "name": "Jia-Wei Han",
+          "id": "2343853966"
+        },
+        {
+          "name": "Xiang-Liang Zhang",
+          "id": "2482342395"
+        },
+        {
+          "name": "Wei Wang",
+          "id": "2343828587"
+        },
+        {
+          "name": "Huan Liu",
+          "id": "2287545693"
+        }
+      ],
+      "year": 2025,
+      "venue": "International Conference on Learning Representations",
+      "score": 0.9747416245004932,
+      "abstract": "Large Language Models (LLMs) as judges and LLM-based data synthesis have emerged as two fundamental LLM-driven data annotation methods in model development. While their combination significantly enhances the efficiency of model training and evaluation, little attention has been given to the potential contamination brought by this new model development paradigm. In this work, we expose preference leakage, a contamination problem in LLM-as-a-judge caused by the relatedness between the synthetic data generators and LLM-based evaluators. To study this issue, we first define three common relatednesses between the data generator LLM and the judge LLM: being the same model, having an inheritance relationship, and belonging to the same model family. Through extensive experiments, we empirically confirm the bias of judges towards their related student models caused by preference leakage across multiple LLM baselines and benchmarks. Further analysis suggests that preference leakage is a pervasive and real-world problem that is harder to detect compared to previously identified biases in LLM-as-a-judge scenarios. All of these findings imply that preference leakage is a widespread and challenging problem in the area of LLM-as-a-judge. We release all codes and data at: https://github.com/David-Li0406/Preference-Leakage.",
+      "corpusId": 276106991,
+      "url": "https://arxiv.org/pdf/2502.01534.pdf"
+    },
+    {
+      "title": "Towards Data Contamination Detection for Modern Large Language Models: Limitations, Inconsistencies, and Oracle Challenges",
+      "authors": [
+        {
+          "name": "Vinay Samuel",
+          "id": "2298040858"
+        },
+        {
+          "name": "Yue Zhou",
+          "id": "2261321156"
+        },
+        {
+          "name": "Henry Peng Zou",
+          "id": "2261285492"
+        }
+      ],
+      "year": 2024,
+      "venue": "International Conference on Computational Linguistics",
+      "score": 0.9747382040078577,
+      "abstract": "As large language models achieve increasingly impressive results, questions arise about whether such performance is from generalizability or mere data memorization. Thus, numerous data contamination detection methods have been proposed. However, these approaches are often validated with traditional benchmarks and early-stage LLMs, leaving uncertainty about their effectiveness when evaluating state-of-the-art LLMs on the contamination of more challenging benchmarks. To address this gap and provide a dual investigation of SOTA LLM contamination status and detection method robustness, we evaluate five contamination detection approaches with four state-of-the-art LLMs across eight challenging datasets often used in modern LLM evaluation. Our analysis reveals that (1) Current methods have non-trivial limitations in their assumptions and practical applications; (2) Notable difficulties exist in detecting contamination introduced during instruction fine-tuning with answer augmentation; and (3) Limited consistencies between SOTA contamination detection techniques. These findings highlight the complexity of contamination detection in advanced LLMs and the urgent need for further research on robust and generalizable contamination evaluation. Our code is available at https://github.com/vsamuel2003/data-contamination.",
+      "corpusId": 272689919,
+      "url": "https://arxiv.org/pdf/2409.09927.pdf"
+    },
+    {
+      "title": "A Taxonomy for Data Contamination in Large Language Models",
+      "authors": [
+        {
+          "name": "Medha Palavalli",
+          "id": "2220962946"
+        },
+        {
+          "name": "Amanda Bertsch",
+          "id": "2138301112"
+        },
+        {
+          "name": "Matthew R. Gormley",
+          "id": "1762110"
+        }
+      ],
+      "year": 2024,
+      "venue": "CONDA",
+      "score": 0.9720231470598215,
+      "abstract": "Large language models pretrained on extensive web corpora demonstrate remarkable performance across a wide range of downstream tasks. However, a growing concern is data contamination, where evaluation datasets may unintentionally be contained in the pretraining corpus, inflating model performance. Decontamination, the process of detecting and removing such data, is a potential solution; yet these contaminants may originate from altered versions of the test set, evading detection during decontamination. How different types of contamination impact the performance of language models on downstream tasks is not fully understood. We present a taxonomy that categorizes the various types of contamination encountered by LLMs during the pretraining phase and identify which types pose the highest risk. We analyze the impact of contamination on two key NLP tasks—summarization and question answering—revealing how different types of contamination influence task performance during evaluation.",
+      "corpusId": 271097946,
+      "url": "https://www.aclanthology.org/2024.conda-1.3.pdf"
+    },
+    {
+      "title": "The Impact of Post-training on Data Contamination",
+      "authors": [
+        {
+          "name": "Muhammed Yusuf Kocyigit",
+          "id": "1665851460"
+        },
+        {
+          "name": "Caglar Yildirim",
+          "id": "2333601924"
+        }
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "score": 0.9717213415480928,
+      "abstract": "We present a controlled study of how dataset contamination interacts with the post-training stages now standard in large language model training pipelines. Starting from clean checkpoints of Qwen2.5 (0.5B/1.5B) and Gemma3 (1B/4B), we inject five copies of GSM8K and MBPP test items into the first 2B tokens of an otherwise 25B token extended pre-training dataset. We then compare the contaminated and clean models both immediately after pre-training and again after two popular post-training methods: supervised fine-tuning (SFT) and reinforcement learning (RL) with group relative policy optimization (GRPO). The applied post-training steps do not have any contamination. Across math and coding benchmarks, we find three consistent patterns: (i) Contamination causes performance spikes that are gradually diminished with continued pre-training. After even 25B tokens the apparent performance inflation of contamination can become close to zero. (ii) Both SFT and GRPO resurface the leaked information, but with different external validity: SFT inflates scores only on the contaminated tasks, whereas GRPO also inflates performance on uncontaminated counterparts (GSMPlus, HumanEval). (iii) Model scale amplifies these tendencies, larger Supervised Fine Tuned models memorize more, while larger GRPO models translate leakage into more generalizable capabilities. Our results underscore the need for contamination audits \\emph{after} post-training and suggest that RL-based post-training, although not immune, can help alleviate contamination-related over-estimation problems.",
+      "corpusId": 284648637,
+      "url": "https://arxiv.org/pdf/2601.06103.pdf"
+    },
+    {
+      "title": "Training on the Test Task Confounds Evaluation and Emergence",
+      "authors": [
+        {
+          "name": "Ricardo Dominguez-Olmedo",
+          "id": "2146535357"
+        },
+        {
+          "name": "Florian E. Dorner",
+          "id": "2064453117"
+        },
+        {
+          "name": "Moritz Hardt",
+          "id": "2310609522"
+        }
+      ],
+      "year": 2024,
+      "venue": "International Conference on Learning Representations",
+      "score": 0.9714926669667898,
+      "abstract": "We study a fundamental problem in the evaluation of large language models that we call training on the test task. Unlike wrongful practices like training on the test data, leakage, or data contamination, training on the test task is not a malpractice. Rather, the term describes a growing set of practices that utilize knowledge about evaluation tasks at training time. We demonstrate that training on the test task confounds both relative model evaluations and claims about emergent capabilities. We argue that the seeming superiority of one model family over another may be explained by a different degree of training on the test task. To this end, we propose an effective method to adjust for the effect of training on the test task on benchmark evaluations. Put simply, to fine-tune each model under comparison on the same task-relevant data prior to evaluation. We then show that instances of emergent behavior disappear gradually as models train on the test task. Our work promotes a new perspective on the evaluation of large language models, with broad implications for benchmarking and the study of emergent capabilities.",
+      "corpusId": 271089080,
+      "url": "https://arxiv.org/pdf/2407.07890.pdf"
+    },
+    {
+      "title": "DCR: Quantifying Data Contamination in LLMs Evaluation",
+      "authors": [
+        {
+          "name": "Cheng Xu",
+          "id": "2153079650"
+        },
+        {
+          "name": "Nan Yan",
+          "id": "2238001867"
+        },
+        {
+          "name": "Shu-Hao Guan",
+          "id": "2304954016"
+        },
+        {
+          "name": "Chang-Hong Jin",
+          "id": "2278654158"
+        },
+        {
+          "name": "Yuke Mei",
+          "id": "2329737085"
+        },
+        {
+          "name": "Yibing Guo",
+          "id": "2478890899"
+        },
+        {
+          "name": "Mohand-Tahar Kechadi",
+          "id": "2266906186"
+        }
+      ],
+      "year": 2025,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9712315622240533,
+      "abstract": "The rapid advancement of large language models (LLMs) has heightened concerns about benchmark data contamination (BDC), where models inadvertently memorize evaluation data during the training process, inflating performance metrics, and undermining genuine generalization assessment. This paper introduces the Data Contamination Risk (DCR) framework, a lightweight, interpretable pipeline designed to detect and quantify BDC risk across four granular levels: semantic, informational, data, and label. By synthesizing contamination scores via a fuzzy inference system, DCR produces a unified DCR Factor that adjusts raw accuracy to reflect contamination-aware performance. Validated on 9 LLMs (0.5B-72B) across sentiment analysis, fake news detection, and arithmetic reasoning tasks, the DCR framework reliably diagnoses contamination severity and with accuracy adjusted using the DCR Factor to within 4% average error across the three benchmarks compared to the uncontaminated baseline. Emphasizing computational efficiency and transparency, DCR provides a practical tool for integrating contamination assessment into routine evaluations, fostering fairer comparisons and enhancing the credibility of LLM benchmarking practices.",
+      "corpusId": 280291401,
+      "url": "https://arxiv.org/pdf/2507.11405.pdf"
+    },
+    {
+      "title": "LLM Benchmark Datasets Should Be Contamination-Resistant",
+      "authors": [
+        {
+          "name": "Ali Al-Lawati",
+          "id": "2279021020"
+        },
+        {
+          "name": "Jason Lucas",
+          "id": "2338830331"
+        },
+        {
+          "name": "Dongwon Lee",
+          "id": "2313701988"
+        },
+        {
+          "name": "Su-Hang Wang",
+          "id": "2277804135"
+        }
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "score": 0.9712274209350358,
+      "abstract": "Benchmark datasets are critical for reproducible, reliable, and discriminative evaluation of LLMs. However, recent studies reveal that many benchmark datasets are included in pretraining corpora, i.e., $\\textit{contaminated}$, which diminishes their value as reliable measures of model generalization. In this paper, we argue that benchmark datasets should be $\\textit{contamination-resistant}$, i.e., $\\textit{unlearnable}$, but support $\\textit{inference}$. To accomplish this, we first highlight the wide prevalence of benchmark dataset contamination and outline the properties of contamination-resistant datasets. Second, we highlight how the asymmetry between the inference and training pipelines in the Transformer architecture can be leveraged to support contamination-resistance. Third, we outline mathematical advancements to make these datasets interoperable across various LLM architectures. Based on the above, we call on the community to ensure the reliability of LLM benchmarking by: (i) advancing novel contamination-resistant methodologies, (ii) developing supporting methods and platforms, and (iii) adopting contamination-resistant benchmarks into existing evaluation pipelines.",
+      "corpusId": 288655387,
+      "url": "https://arxiv.org/pdf/2605.19999.pdf"
+    },
+    {
+      "title": "Silicon Bureaucracy and AI Test-Oriented Education: Contamination Sensitivity and Score Confidence in LLM Benchmarks",
+      "authors": [
+        {
+          "name": "Yi-Liang Song",
+          "id": "2329081258"
+        },
+        {
+          "name": "Hong-Jun An",
+          "id": "2296711537"
+        },
+        {
+          "name": "Jiangan Chen",
+          "id": "2404011673"
+        },
+        {
+          "name": "Xu Yan",
+          "id": "2144474567"
+        },
+        {
+          "name": "Huan Song",
+          "id": "2386944054"
+        },
+        {
+          "name": "Jia-Wei Shao",
+          "id": "2349761168"
+        },
+        {
+          "name": "Xue-Long Li",
+          "id": "2329142928"
+        }
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "score": 0.9710706709725492,
+      "abstract": "Public benchmarks increasingly govern how large language models (LLMs) are ranked, selected, and deployed. We frame this benchmark-centered regime as Silicon Bureaucracy and AI Test-Oriented Education, and argue that it rests on a fragile assumption: that benchmark scores directly reflect genuine generalization. In practice, however, such scores may conflate exam-oriented competence with principled capability, especially when contamination and semantic leakage are difficult to exclude from modern training pipelines. We therefore propose an audit framework for analyzing contamination sensitivity and score confidence in LLM benchmarks. Using a router-worker setup, we compare a clean-control condition with noisy conditions in which benchmark problems are systematically deleted, rewritten, and perturbed before being passed downstream. For a genuinely clean benchmark, noisy conditions should not consistently outperform the clean-control baseline. Yet across multiple models, we find widespread but heterogeneous above-baseline gains under noisy conditions, indicating that benchmark-related cues may be reassembled and can reactivate contamination-related memory. These results suggest that similar benchmark scores may carry substantially different levels of confidence. Rather than rejecting benchmarks altogether, we argue that benchmark-based evaluation should be supplemented with explicit audits of contamination sensitivity and score confidence.",
+      "corpusId": 286766522,
+      "url": "https://arxiv.org/pdf/2603.21636.pdf"
+    },
+    {
+      "title": "LNE-Blocking: An Efficient Framework for Contamination Mitigation Evaluation on Large Language Models",
+      "authors": [
+        {
+          "name": "Ruijie Hou",
+          "id": "2396753578"
+        },
+        {
+          "name": "Yue-Yang Jiao",
+          "id": "2381246735"
+        },
+        {
+          "name": "Han-Xu Hu",
+          "id": "2254179604"
+        },
+        {
+          "name": "Ying-Ming Li",
+          "id": "2449942569"
+        },
+        {
+          "name": "Wai Lam",
+          "id": "2253479907"
+        },
+        {
+          "name": "Huajian Zhang",
+          "id": "2217912664"
+        },
+        {
+          "name": "H. Lu",
+          "id": "2156273800"
+        }
+      ],
+      "year": 2025,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9707917380684539,
+      "abstract": "The problem of data contamination is now almost inevitable during the development of large language models (LLMs), with the training data commonly integrating those evaluation benchmarks even unintentionally. This problem subsequently makes it hard to benchmark LLMs fairly. Instead of constructing contamination-free datasets (quite hard), we propose a novel framework, \\textbf{LNE-Blocking}, to restore model performance prior to contamination on potentially leaked datasets. Our framework consists of two components: contamination detection and disruption operation. For the prompt, the framework first uses the contamination detection method, \\textbf{LNE}, to assess the extent of contamination in the model. Based on this, it adjusts the intensity of the disruption operation, \\textbf{Blocking}, to elicit non-memorized responses from the model. Our framework is the first to efficiently restore the model's greedy decoding performance. This comes with a strong performance on multiple datasets with potential leakage risks, and it consistently achieves stable recovery results across different models and varying levels of data contamination. We release the code at https://github.com/RuijieH/LNE-Blocking to facilitate research.",
+      "corpusId": 281394832,
+      "url": "https://arxiv.org/pdf/2509.15218.pdf"
+    },
+    {
+      "title": "Simulating Training Data Leakage in Multiple-Choice Benchmarks for LLM Evaluation",
+      "authors": [
+        {
+          "name": "N. Hidayat",
+          "id": "2006148194"
+        },
+        {
+          "name": "Muhammad Dehan Al Kautsar",
+          "id": "2369818835"
+        },
+        {
+          "name": "A. Wicaksono",
+          "id": "2691382"
+        },
+        {
+          "name": "Fajri Koto",
+          "id": "2346108543"
+        }
+      ],
+      "year": 2025,
+      "venue": "Proceedings of the 5th Workshop on Evaluation and Comparison of NLP Systems",
+      "score": 0.9707601816684539,
+      "abstract": "The performance of large language models (LLMs) continues to improve, as reflected in rising scores on standard benchmarks. However, the lack of transparency around training data raises concerns about potential overlap with evaluation sets and the fairness of reported results. Although prior work has proposed methods for detecting data leakage, these approaches primarily focus on identifying outliers and have not been evaluated under controlled simulated leakage conditions. In this work, we compare existing leakage detection techniques, namely permutation and n-gram-based methods, under a continual pretraining setup that simulates real-world leakage scenarios, and additionally explore a lightweight method we call semi-half question. Although semi-half offers a low-cost alternative, our analysis shows that the n-gram method consistently achieves the highest F1-score. We also refine these techniques to support instance-level detection and reduce computational overhead. Leveraging the best-performing method, we create cleaned versions of MMLU and HellaSwag, and re-evaluate several LLMs. Our findings present a practical path toward more reliable and transparent evaluations, and we recommend contamination checks as a standard step before releasing benchmark results.",
+      "corpusId": 279071182,
+      "url": "https://arxiv.org/pdf/2505.24263.pdf"
+    },
+    {
+      "title": "A Comprehensive Survey of Contamination Detection Methods in Large Language Models",
+      "authors": [
+        {
+          "name": "Mathieu Ravaut",
+          "id": "14038850"
+        },
+        {
+          "name": "Bosheng Ding",
+          "id": "2064493724"
+        },
+        {
+          "name": "Fangkai Jiao",
+          "id": "1689176705"
+        },
+        {
+          "name": "Hailin Chen",
+          "id": "2258571998"
+        },
+        {
+          "name": "Xingxuan Li",
+          "id": "2155447436"
+        },
+        {
+          "name": "Ruochen Zhao",
+          "id": "2091437375"
+        },
+        {
+          "name": "Chengwei Qin",
+          "id": "2084609980"
+        },
+        {
+          "name": "Cai-Ming Xiong",
+          "id": "2267728986"
+        },
+        {
+          "name": "Shafiq R. Joty",
+          "id": "2708940"
+        }
+      ],
+      "year": 2024,
+      "venue": "Trans. Mach. Learn. Res.",
+      "score": 0.9706475243965377,
+      "abstract": "With the rise of Large Language Models (LLMs) in recent years, abundant new opportunities are emerging, but also new challenges, among which contamination is quickly becoming critical. Business applications and fundraising in Artificial Intelligence (AI) have reached a scale at which a few percentage points gained on popular question-answering benchmarks could translate into dozens of millions of dollars, placing high pressure on model integrity. At the same time, it is becoming harder and harder to keep track of the data that LLMs have seen; if not impossible with closed-source models like GPT-4 and Claude-3 not divulging any information on the training set. As a result, contamination becomes a major issue: LLMs'performance may not be reliable anymore, as the high performance may be at least partly due to their previous exposure to the data. This limitation jeopardizes real capability improvement in the field of NLP, yet, there remains a lack of methods on how to efficiently detect contamination. In this paper, we survey all recent work on contamination detection with LLMs, analyzing their methodologies and use cases to shed light on the appropriate usage of contamination detection methods. Our work calls the NLP research community's attention into systematically taking into account contamination bias in LLM evaluation.",
+      "corpusId": 268819579,
+      "url": "https://arxiv.org/pdf/2404.00699.pdf"
+    },
+    {
+      "title": "Evaluation data contamination in LLMs: how do we measure it and (when) does it matter?",
+      "authors": [
+        {
+          "name": "Aaditya K. Singh",
+          "id": "2306863572"
+        },
+        {
+          "name": "Muhammed Yusuf Kocyigit",
+          "id": "1665851460"
+        },
+        {
+          "name": "Andrew Poulton",
+          "id": "2282542314"
+        },
+        {
+          "name": "David Esiobu",
+          "id": "71039937"
+        },
+        {
+          "name": "Maria Lomeli",
+          "id": "2253400960"
+        },
+        {
+          "name": "Gergely Szilvasy",
+          "id": "2253402270"
+        },
+        {
+          "name": "Dieuwke Hupkes",
+          "id": "3449411"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.970336344333411,
+      "abstract": "Hampering the interpretation of benchmark scores, evaluation data contamination has become a growing concern in the evaluation of LLMs, and an active area of research studies its effects. While evaluation data contamination is easily understood intuitively, it is surprisingly difficult to define precisely which samples should be considered contaminated and, consequently, how it impacts benchmark scores. We propose that these questions should be addressed together and that contamination metrics can be assessed based on whether models benefit from the examples they mark contaminated. We propose a novel analysis method called ConTAM, and show with a large scale survey of existing and novel n-gram based contamination metrics across 13 benchmarks and 7 models from 2 different families that ConTAM can be used to better understand evaluation data contamination and its effects. We find that contamination may have a much larger effect than reported in recent LLM releases and benefits models differently at different scales. We also find that considering only the longest contaminated substring provides a better signal than considering a union of all contaminated substrings, and that doing model and benchmark specific threshold analysis greatly increases the specificity of the results. Lastly, we investigate the impact of hyperparameter choices, finding that, among other things, both using larger values of n and disregarding matches that are infrequent in the pre-training data lead to many false negatives. With ConTAM, we provide a method to empirically ground evaluation data contamination metrics in downstream effects. With our exploration, we shed light on how evaluation data contamination can impact LLMs and provide insight into the considerations important when doing contamination analysis. We end our paper by discussing these in more detail and providing concrete suggestions for future work.",
+      "corpusId": 273850342,
+      "url": "https://arxiv.org/pdf/2411.03923.pdf"
+    },
+    {
+      "title": "Data Contamination Can Cross Language Barriers",
+      "authors": [
+        {
+          "name": "Feng Yao",
+          "id": "2297810571"
+        },
+        {
+          "name": "Yu-Fan Zhuang",
+          "id": "1505801820"
+        },
+        {
+          "name": "Zi-Hao Sun",
+          "id": "2334445894"
+        },
+        {
+          "name": "Su-Nan Xu",
+          "id": "48923028"
+        },
+        {
+          "name": "Animesh Kumar",
+          "id": "2297831856"
+        },
+        {
+          "name": "Jing-Bo Shang",
+          "id": "2297773933"
+        }
+      ],
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.970322612733411,
+      "abstract": "The opacity in developing large language models (LLMs) is raising growing concerns about the potential contamination of public benchmarks in the pre-training data. Existing contamination detection methods are typically based on the text overlap between training and evaluation data, which can be too superficial to reflect deeper forms of contamination. In this paper, we first present a cross-lingual form of contamination that inflates LLMs’ performance while evading current detection methods, deliberately injected by overfitting LLMs on the translated versions of benchmark test sets. Then, we propose generalization-based approaches to unmask such deeply concealed contamination. Specifically, we examine the LLM’s performance change after modifying the original benchmark by replacing the false answer choices with correct ones from other questions. Contaminated models can hardly generalize to such easier situations, where the false choices can be not even wrong, as all choices are correct in their memorization. Experimental results demonstrate that cross-lingual contamination can easily fool existing detection methods, but not ours. In addition, we discuss the potential utilization of cross-lingual contamination in interpreting LLMs’ working mechanisms and in post-training LLMs for enhanced multilingual capabilities.",
+      "corpusId": 270620798,
+      "url": "https://www.aclanthology.org/2024.emnlp-main.990.pdf"
+    },
+    {
+      "title": "Empirical and Sustainability Aspects of Software Engineering Research in the Era of Large Language Models: A Reflection",
+      "authors": [
+        {
+          "name": "David Williams",
+          "id": "2267259987"
+        },
+        {
+          "name": "M. Kechagia",
+          "id": "3126897"
+        },
+        {
+          "name": "Max Hort",
+          "id": "2091097171"
+        },
+        {
+          "name": "A. Aleti",
+          "id": "2387149"
+        },
+        {
+          "name": "Justyna Petke",
+          "id": "2260361638"
+        },
+        {
+          "name": "Federica Sarro",
+          "id": "2260686724"
+        }
+      ],
+      "year": 2025,
+      "venue": "NIER@ICSE",
+      "score": 0.9697559685757045,
+      "abstract": "Software Engineering (SE) research involving the use of Large Language Models (LLMs) has introduced several new challenges related to rigour in benchmarking, contamination, replicability, and sustainability. In this paper, we invite the research community to reflect on how these challenges are addressed in SE. Our results provide a structured overview of current LLM-based SE research at ICSE, highlighting both encouraging practices and persistent shortcomings. We conclude with recommendations to strengthen benchmarking rigour, improve replicability, and address the financial and environmental costs of LLM-based SE.",
+      "corpusId": 282592725,
+      "url": "http://dl.acm.org/citation.cfm?id=3786827"
+    },
+    {
+      "title": "PaCoST: Paired Confidence Significance Testing for Benchmark Contamination Detection in Large Language Models",
+      "authors": [
+        {
+          "name": "Huixuan Zhang",
+          "id": "2288559437"
+        },
+        {
+          "name": "Yun Lin",
+          "id": "2297335276"
+        },
+        {
+          "name": "Xiao-Jun Wan",
+          "id": "2288537941"
+        }
+      ],
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9695498106502368,
+      "abstract": "Large language models (LLMs) are known to be trained on vast amounts of data, which may unintentionally or intentionally include data from commonly used benchmarks. This inclusion can lead to cheatingly high scores on model leaderboards, yet result in disappointing performance in real-world applications. To address this benchmark contamination problem, we first propose a set of requirements that practical contamination detection methods should follow. Following these proposed requirements, we introduce PaCoST, a Paired Confidence Significance Testing to effectively detect benchmark contamination in LLMs. Our method constructs a counterpart for each piece of data with the same distribution, and performs statistical analysis of the corresponding confidence to test whether the model is significantly more confident under the original benchmark. We validate the effectiveness of PaCoST and apply it on popular open-source models and benchmarks. We find that almost all models and benchmarks we tested are suspected contaminated more or less. We finally call for new LLM evaluation methods.",
+      "corpusId": 270737802,
+      "url": "https://arxiv.org/pdf/2406.18326.pdf"
+    },
+    {
+      "title": "How Quantization Shapes Bias in Large Language Models",
+      "authors": [
+        {
+          "name": "Federico Marcuzzi",
+          "id": "1617901939"
+        },
+        {
+          "name": "Xuefei Ning",
+          "id": "2325009144"
+        },
+        {
+          "name": "Roy Schwartz",
+          "id": "2300177208"
+        },
+        {
+          "name": "Iryna Gurevych",
+          "id": "2260340390"
+        }
+      ],
+      "year": 2025,
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "score": 0.9688297170817984,
+      "abstract": "This work presents a comprehensive evaluation of how quantization affects model bias, with particular attention to its impact on individual demographic subgroups. We focus on weight and activation quantization strategies and examine their effects across a broad range of bias types, including stereotypes, fairness, toxicity, and sentiment. We employ both probability- and generated text-based metrics across 13 benchmarks and evaluate models that differ in architecture family and reasoning ability. Our findings show that quantization has a nuanced impact on bias: while it can reduce model toxicity and does not significantly impact sentiment, it tends to slightly increase stereotypes and unfairness in generative tasks, especially under aggressive compression. These trends are generally consistent across demographic categories and subgroups, and model types, although their magnitude depends on the specific setting. Overall, our results highlight the importance of carefully balancing efficiency and ethical considerations when applying quantization in practice.",
+      "corpusId": 280711107,
+      "url": "https://arxiv.org/pdf/2508.18088.pdf"
+    },
+    {
+      "title": "BRIDGE: Benchmarking Large Language Models for Understanding Real-world Clinical Practice Text",
+      "authors": [
+        {
+          "name": "Jiageng Wu",
+          "id": "2109412978"
+        },
+        {
+          "name": "B. Gu",
+          "id": "2316558862"
+        },
+        {
+          "name": "Ren Zhou",
+          "id": "2358858179"
+        },
+        {
+          "name": "Kevin Xie",
+          "id": "2357935641"
+        },
+        {
+          "name": "Doug Snyder",
+          "id": "2357962643"
+        },
+        {
+          "name": "Yi-Xing Jiang",
+          "id": "2275838560"
+        },
+        {
+          "name": "Valentina Carducci",
+          "id": "2298118281"
+        },
+        {
+          "name": "R. Wyss",
+          "id": "11658858"
+        },
+        {
+          "name": "R. Desai",
+          "id": "2268763300"
+        },
+        {
+          "name": "Emily Alsentzer",
+          "id": "6003726"
+        },
+        {
+          "name": "L. Celi",
+          "id": "143605744"
+        },
+        {
+          "name": "A. Rodman",
+          "id": "48883481"
+        },
+        {
+          "name": "Sebastian Schneeweiss",
+          "id": "2247710362"
+        },
+        {
+          "name": "Jonathan H. Chen",
+          "id": "2301503096"
+        },
+        {
+          "name": "S. Romero-Brufau",
+          "id": "1402528690"
+        },
+        {
+          "name": "K. Lin",
+          "id": "31173056"
+        },
+        {
+          "name": "Jie Yang",
+          "id": "145889118"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9684996603334407,
+      "abstract": "Large language models (LLMs) hold great promise for medical applications and are evolving rapidly, with new models being released at an accelerated pace. However, benchmarking on large-scale real-world data such as electronic health records (EHRs) is critical, as clinical decisions are directly informed by these sources, yet current evaluations remain limited. Most existing benchmarks rely on medical exam-style questions or PubMed-derived text, failing to capture the complexity of real-world clinical data. Others focus narrowly on specific application scenarios, limiting their generalizability across broader clinical use. To address this gap, we present BRIDGE, a comprehensive multilingual benchmark comprising 87 tasks sourced from real-world clinical data sources across nine languages. It covers eight major task types spanning the entire continuum of patient care across six clinical stages and 20 representative applications, including triage and referral, consultation, information extraction, diagnosis, prognosis, and billing coding, and involves 14 clinical specialties. We systematically evaluated 95 LLMs (including DeepSeek-R1, GPT-4o, Gemini series, and Qwen3 series) under various inference strategies. Our results reveal substantial performance variation across model sizes, languages, natural language processing tasks, and clinical specialties. Notably, we demonstrate that open-source LLMs can achieve performance comparable to proprietary models, while medically fine-tuned LLMs based on older architectures often underperform versus updated general-purpose models. The BRIDGE and its corresponding leaderboard serve as a foundational resource and a unique reference for the development and evaluation of new LLMs in real-world clinical text understanding. The BRIDGE leaderboard: https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard",
+      "corpusId": 278164704,
+      "url": "https://arxiv.org/pdf/2504.19467.pdf"
+    },
+    {
+      "title": "Contamination Report for Multilingual Benchmarks",
+      "authors": [
+        {
+          "name": "Sanchit Ahuja",
+          "id": "2266387781"
+        },
+        {
+          "name": "Varun Gumma",
+          "id": "2140408530"
+        },
+        {
+          "name": "Sunayana Sitaram",
+          "id": "2256989615"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.968118789683341,
+      "abstract": "Benchmark contamination refers to the presence of test datasets in Large Language Model (LLM) pre-training or post-training data. Contamination can lead to inflated scores on benchmarks, compromising evaluation results and making it difficult to determine the capabilities of models. In this work, we study the contamination of popular multilingual benchmarks in LLMs that support multiple languages. We use the Black Box test to determine whether $7$ frequently used multilingual benchmarks are contaminated in $7$ popular open and closed LLMs and find that almost all models show signs of being contaminated with almost all the benchmarks we test. Our findings can help the community determine the best set of benchmarks to use for multilingual evaluation.",
+      "corpusId": 273507876,
+      "url": "https://arxiv.org/pdf/2410.16186.pdf"
+    },
+    {
+      "title": "CAP: Data Contamination Detection via Consistency Amplification",
+      "authors": [
+        {
+          "name": "Yi Zhao",
+          "id": "2284551755"
+        },
+        {
+          "name": "Jing Li",
+          "id": "2282848438"
+        },
+        {
+          "name": "Lin-Yi Yang",
+          "id": "2145500840"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.9680316469611973,
+      "abstract": "Large language models (LLMs) are widely used, but concerns about data contamination challenge the reliability of LLM evaluations. Existing contamination detection methods are often task-specific or require extra prerequisites, limiting practicality. We propose a novel framework, Consistency Amplification-based Data Contamination Detection (CAP), which introduces the Performance Consistency Ratio (PCR) to measure dataset leakage by leveraging LM consistency. To the best of our knowledge, this is the first method to explicitly differentiate between fine-tuning and contamination, which is crucial for detecting contamination in domain-specific models. Additionally, CAP is applicable to various benchmarks and works for both white-box and black-box models. We validate CAP's effectiveness through experiments on seven LLMs and four domain-specific benchmarks. Our findings also show that composite benchmarks from various dataset sources are particularly prone to unintentional contamination. Codes will be publicly available soon.",
+      "corpusId": 273502439,
+      "url": "https://arxiv.org/pdf/2410.15005.pdf"
+    },
+    {
+      "title": "Data Contamination Through the Lens of Time",
+      "authors": [
+        {
+          "name": "Manley Roberts",
+          "id": "2179329459"
+        },
+        {
+          "name": "Himanshu Thakur",
+          "id": "71835707"
+        },
+        {
+          "name": "Christine Herlihy",
+          "id": "98634534"
+        },
+        {
+          "name": "Colin White",
+          "id": "2263465506"
+        },
+        {
+          "name": "Samuel Dooley",
+          "id": "2066631240"
+        }
+      ],
+      "year": 2023,
+      "venue": "arXiv.org",
+      "score": 0.9672469386982512,
+      "abstract": "Recent claims about the impressive abilities of large language models (LLMs) are often supported by evaluating publicly available benchmarks. Since LLMs train on wide swaths of the internet, this practice raises concerns of data contamination, i.e., evaluating on examples that are explicitly or implicitly included in the training data. Data contamination remains notoriously challenging to measure and mitigate, even with partial attempts like controlled experimentation of training data, canary strings, or embedding similarities. In this work, we conduct the first thorough longitudinal analysis of data contamination in LLMs by using the natural experiment of training cutoffs in GPT models to look at benchmarks released over time. Specifically, we consider two code/mathematical problem-solving datasets, Codeforces and Project Euler, and find statistically significant trends among LLM pass rate vs. GitHub popularity and release date that provide strong evidence of contamination. By open-sourcing our dataset, raw results, and evaluation framework, our work paves the way for rigorous analyses of data contamination in modern models. We conclude with a discussion of best practices and future steps for publicly releasing benchmarks in the age of LLMs that train on webscale data.",
+      "corpusId": 264172693,
+      "url": "https://arxiv.org/pdf/2310.10628.pdf"
+    },
+    {
+      "title": "Evaluating the Quality of Benchmark Datasets for Low-Resource Languages: A Case Study on Turkish",
+      "authors": [
+        {
+          "name": "Ayse Aysu Cengiz",
+          "id": "2403988875"
+        },
+        {
+          "name": "Ahmet Kaan Sever",
+          "id": "2355353983"
+        },
+        {
+          "name": "Elif Ecem Ümütlü",
+          "id": "2531595015"
+        },
+        {
+          "name": "Naime Seyma Erdem",
+          "id": "3386983"
+        },
+        {
+          "name": "Burak Aytan",
+          "id": "2183410215"
+        },
+        {
+          "name": "Büsra Tufan",
+          "id": "2410053339"
+        },
+        {
+          "name": "Abdullah Topraksoy",
+          "id": "2355354841"
+        },
+        {
+          "name": "Esra Darici",
+          "id": "2355355031"
+        },
+        {
+          "name": "Cagri Toraman",
+          "id": "2648640"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9670518257713396,
+      "abstract": "The reliance on translated or adapted datasets from English or multilingual resources introduces challenges regarding linguistic and cultural suitability. This study addresses the need for robust and culturally appropriate benchmarks by evaluating the quality of 17 commonly used Turkish benchmark datasets. Using a comprehensive framework that assesses six criteria, both human and LLM-judge annotators provide detailed evaluations to identify dataset strengths and shortcomings. Our results reveal that 70% of the benchmark datasets fail to meet our heuristic quality standards. The correctness of the usage of technical terms is the strongest criterion, but 85% of the criteria are not satisfied in the examined datasets. Although LLM judges demonstrate potential, they are less effective than human annotators, particularly in understanding cultural common sense knowledge and interpreting fluent, unambiguous text. GPT-4o has stronger labeling capabilities for grammatical and technical tasks, while Llama3.3-70B excels at correctness and cultural knowledge evaluation. Our findings emphasize the urgent need for more rigorous quality control in creating and adapting datasets for low-resource languages.",
+      "corpusId": 277781442,
+      "url": "https://arxiv.org/pdf/2504.09714.pdf"
+    },
+    {
+      "title": "When Benchmarks Leak: Inference-Time Decontamination for LLMs",
+      "authors": [
+        {
+          "name": "Jian Chai",
+          "id": "2379879529"
+        },
+        {
+          "name": "Zhe Yu",
+          "id": "2392995297"
+        },
+        {
+          "name": "J. Sakuma",
+          "id": "2285470925"
+        }
+      ],
+      "year": 2026,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "score": 0.9661239006517341,
+      "abstract": "Benchmark-based evaluation is the de facto standard for comparing large language models (LLMs). However, its reliability is increasingly threatened by test set contamination, where test samples or their close variants leak into training data and artificially inflate reported performance. To address this issue, prior work has explored two main lines of mitigation. One line attempts to identify and remove contaminated benchmark items before evaluation, but this inevitably alters the evaluation set itself and becomes unreliable when contamination is moderate or severe. The other line preserves the benchmark and instead suppresses contaminated behavior at evaluation time; however, such interventions often interfere with normal inference and lead to noticeable performance degradation on clean inputs. We propose DeconIEP, a decontamination framework that operates entirely during evaluation by applying small, bounded perturbations in the input embedding space. Guided by a relatively less-contaminated reference model, DeconIEP learns an instance-adaptive perturbation generator that steers the evaluated model away from memorization-driven shortcut pathways. Across multiple open-weight LLMs and benchmarks, extensive empirical results show that DeconIEP achieves strong decontamination effectiveness while incurring only minimal degradation in benign utility.",
+      "corpusId": 285071975,
+      "url": "https://arxiv.org/pdf/2601.19334.pdf"
+    },
+    {
+      "title": "The Illusion of Reasoning: Exposing Evasive Data Contamination in LLMs via Zero-CoT Truncation",
+      "authors": [
+        {
+          "name": "Yi-Fan Lan",
+          "id": "2381244609"
+        },
+        {
+          "name": "Yuan-Pu Cao",
+          "id": "2269263491"
+        },
+        {
+          "name": "Hanyu Wang",
+          "id": "2344898421"
+        },
+        {
+          "name": "Lu Lin",
+          "id": "2302811695"
+        },
+        {
+          "name": "Jing-Hui Chen",
+          "id": "2257310626"
+        }
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "score": 0.9658469657107692,
+      "abstract": "Large language models (LLMs) have demonstrated impressive reasoning abilities across a wide range of tasks, but data contamination undermines the objective evaluation of these capabilities. This problem is further exacerbated by malicious model publishers who use evasive, or indirect, contamination strategies, such as paraphrasing benchmark data to evade existing detection methods and artificially boost leaderboard performance. Current approaches struggle to reliably detect such stealthy contamination. In this work, we uncover a critical phenomenon: a model's generated reasoning steps actively mask its underlying memorization. Inspired by this, we propose the Zero-CoT Probe (ZCP), a novel black-box detection method that deliberately truncates the entire Chain-of-Thought (CoT) process to expose latent shortcut mappings. To further isolate memorization from the model's intrinsic problem-solving capabilities, ZCP compares the model's zero-CoT performance on the original benchmark against an isomorphically perturbed reference dataset. Furthermore, we introduce Contamination Confidence, a metric that quantifies both the likelihood and severity of contamination, moving beyond simple binary classifications. Extensive experiments on both previously identified contaminated models and specially fine-tuned contaminated models demonstrate that ZCP robustly detects both direct and evasive data contamination. The code for ZCP is accessible at https://github.com/Yifan-Lan/zero-cot-probe.",
+      "corpusId": 288651734,
+      "url": "https://arxiv.org/pdf/2605.21856.pdf"
+    },
+    {
+      "title": "When Flores Bloomz Wrong: Cross-Direction Contamination in Machine Translation Evaluation",
+      "authors": [
+        {
+          "name": "David Tan",
+          "id": "2409793541"
+        },
+        {
+          "name": "Pinzhen Chen",
+          "id": "143616669"
+        },
+        {
+          "name": "Josef van Genabith",
+          "id": "7519068"
+        },
+        {
+          "name": "Koel Dutta Chowdhury",
+          "id": "24870762"
+        }
+      ],
+      "year": 2026,
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "score": 0.9656900855608206,
+      "abstract": "Large language models (LLMs) can be benchmark-contaminated, resulting in inflated scores that mask memorization as generalization, and in multilingual settings, this memorization can even transfer to\"uncontaminated\"languages. Using the FLORES-200 translation benchmark as a diagnostic, we study two 7-8B instruction-tuned multilingual LLMs: Bloomz, which was trained on FLORES, and Llama as an uncontaminated control. We confirm Bloomz's FLORES contamination and demonstrate that machine translation contamination can be cross-directional, artificially boosting performance in unseen translation directions due to target-side memorization. Further analysis shows that recall of memorized references often persists despite various source-side perturbation efforts like paraphrasing and named entity replacement. However, replacing named entities leads to a consistent decrease in BLEU, suggesting an effective probing method for memorization in contaminated models.",
+      "corpusId": 285102086,
+      "url": "https://arxiv.org/pdf/2601.20858.pdf"
+    },
+    {
+      "title": "DVD: A Robust Method for Detecting Variant Contamination in Large Language Model Evaluation",
+      "authors": [
+        {
+          "name": "Ren-Zhao Liang",
+          "id": "2387213475"
+        },
+        {
+          "name": "Jing-Ru Chen",
+          "id": "2387381118"
+        },
+        {
+          "name": "Bowen Jia",
+          "id": "2285770664"
+        },
+        {
+          "name": "B. Deng",
+          "id": "2403197080"
+        },
+        {
+          "name": "Cheng-Gang Xie",
+          "id": "2390324523"
+        },
+        {
+          "name": "Yi-Dong Wang",
+          "id": "2349814570"
+        },
+        {
+          "name": "Ke Jin",
+          "id": "2305685567"
+        },
+        {
+          "name": "Xin Wang",
+          "id": "2403250210"
+        },
+        {
+          "name": "Lin-Feng Zhang",
+          "id": "48571535"
+        },
+        {
+          "name": "Cun-Xiang Wang",
+          "id": "2335627134"
+        }
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9655318328904938,
+      "abstract": "Evaluating large language models (LLMs) is increasingly confounded by \\emph{variant contamination}: the training corpus contains semantically equivalent yet lexically or syntactically altered versions of test items. Unlike verbatim leakage, these paraphrased or structurally transformed variants evade existing detectors based on sampling consistency or perplexity, thereby inflating benchmark scores via memorization rather than genuine reasoning. We formalize this problem and introduce \\textbf{DVD} (\\textbf{D}etection via \\textbf{V}ariance of generation \\textbf{D}istribution), a single-sample detector that models the local output distribution induced by temperature sampling. Our key insight is that contaminated items trigger alternation between a \\emph{memory-adherence} state and a \\emph{perturbation-drift} state, yielding abnormally high variance in the synthetic difficulty of low-probability tokens; uncontaminated items remain in drift with comparatively smooth variance. We construct the first benchmark for variant contamination across two domains Omni-MATH and SuperGPQA by generating and filtering semantically equivalent variants, and simulate contamination via fine-tuning models of different scales and architectures (Qwen2.5 and Llama3.1). Across datasets and models, \\textbf{DVD} consistently outperforms perplexity-based, Min-$k$\\%++, edit-distance (CDD), and embedding-similarity baselines, while exhibiting strong robustness to hyperparameters. Our results establish variance of the generation distribution as a principled and practical fingerprint for detecting variant contamination in LLM evaluation.",
+      "corpusId": 284544630,
+      "url": "https://arxiv.org/pdf/2601.04895.pdf"
+    },
+    {
+      "title": "A Controlled Study on the Impact of Input-Only vs.Input-Output Contamination on Benchmark Evaluation of Large Language Models",
+      "authors": [
+        {
+          "name": "Karan Singh",
+          "id": "2305247962"
+        },
+        {
+          "name": "Danish Iqbal",
+          "id": "2437440627"
+        },
+        {
+          "name": "Sami S Ahmad",
+          "id": "144732619"
+        },
+        {
+          "name": "Vansh Deol",
+          "id": "2437434461"
+        }
+      ],
+      "year": 2026,
+      "venue": "International Journal of Science, Strategic Management and Technology",
+      "score": 0.9654620304761905,
+      "abstract": "Benchmark datasets are widely used to evaluate Large Language Models (LLMs), but the inclusion of evaluation data in pretraining corpora raises significant contamination concerns. Such exposure can artificially inflate performance, obscuring true model capabilities. This work conducts a controlled empirical study of benchmark contamination using four open- weight models (TinyLlama, Qwen2.5-1.5B, Phi-2, and Gemma- 2B-it) evaluated on OpenBookQA. We compare two conditions via LoRA finetuning: input-only contamination (exposure to questions) and input-output contamination (exposure to questions and answers).\n\nBeyond standard accuracy, we evaluate contamination using behavioral metrics, including prediction agreement and prediction transitions. Our results demonstrate that input-output contami- nation consistently drives stronger performance gains and larger behavioral shifts. Notably, partial benchmark exposure (input- only) substantially alters benchmark prediction behavior, whereas explicit answer exposure (input-output) primarily promotes memorization. Furthermore, contamination substantially alters prediction behavior even when aggregate benchmark accuracy changes remain small. These findings demonstrate that accuracy alone is an insufficient metric for capturing contamination-induced changes, highlighting the necessity of behavioral evaluation in LLM assessment.",
+      "corpusId": 288502918,
+      "url": "https://doi.org/10.55041/ijsmt.v2i5.310"
+    },
+    {
+      "title": "On Inter-Dataset Code Duplication and Data Leakage in Large Language Models",
+      "authors": [
+        {
+          "name": "José Antonio Hernández López",
+          "id": "2279620921"
+        },
+        {
+          "name": "Bo-Qi Chen",
+          "id": "2237865625"
+        },
+        {
+          "name": "M. Saad",
+          "id": "2211603201"
+        },
+        {
+          "name": "Tushar Sharma",
+          "id": "2279544583"
+        },
+        {
+          "name": "D'aniel Varr'o",
+          "id": "2279547379"
+        }
+      ],
+      "year": 2024,
+      "venue": "IEEE Transactions on Software Engineering",
+      "score": 0.9654067438390651,
+      "abstract": "<italic>Motivation.</italic> Large language models (<sc>LLM</sc>s) have exhibited remarkable proficiency in diverse software engineering (<sc>SE</sc>) tasks, such as code summarization, code translation, and code search. Handling such tasks typically involves acquiring foundational coding knowledge on large, general-purpose datasets during a pre-training phase, and subsequently refining on smaller, task-specific datasets as part of a fine-tuning phase. <italic>Problem statement.</italic> Data leakage <italic>i.e.,</italic> using information of the test set to perform the model training, is a well-known issue in training of machine learning models. A manifestation of this issue is the intersection of the training and testing splits. While <italic>intra-dataset</italic> code duplication examines this intersection within a given dataset and has been addressed in prior research, <italic>inter-dataset code duplication</italic>, which gauges the overlap between different datasets, remains largely unexplored. If this phenomenon exists, it could compromise the integrity of <sc>LLM</sc> evaluations because of the inclusion of fine-tuning test samples that were already encountered during pre-training, resulting in inflated performance metrics. <italic>Contribution.</italic> This paper explores the phenomenon of inter-dataset code duplication and its impact on evaluating <sc>LLM</sc>s across diverse <sc>SE</sc> tasks. <italic>Study design.</italic> We conduct an empirical study using the <sc>CodeSearchNet</sc> dataset (<sc>csn</sc>), a widely adopted pre-training dataset, and five fine-tuning datasets used for various <sc>SE</sc> tasks. We first identify the intersection between the pre-training and fine-tuning datasets using a deduplication process. Next, we pre-train two versions of <sc>LLM</sc>s using a subset of <sc>csn</sc>: one leaky <sc>LLM</sc>, which includes the identified intersection in its pre-training set, and one non-leaky <sc>LLM</sc> that excludes these samples. Finally, we fine-tune both models and compare their performances using fine-tuning test samples that are part of the intersection. <italic>Results.</italic> Our findings reveal a potential threat to the evaluation of <sc>LLM</sc>s across multiple <sc>SE</sc> tasks, stemming from the inter-dataset code duplication phenomenon. We also demonstrate that this threat is accentuated by the chosen fine-tuning technique. Furthermore, we provide evidence that open-source models such as <sc>CodeBERT</sc>, <sc>GraphCodeBERT</sc>, and <sc>UnixCoder</sc> could be affected by inter-dataset duplication. Based on our findings, we delve into prior research that may be susceptible to this threat. Additionally, we offer guidance to <sc>SE</sc> researchers on strategies to prevent inter-dataset code duplication.",
+      "corpusId": 266999336,
+      "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10759822"
+    },
+    {
+      "title": "TRACER: A Semantic-Aware Framework for Fine-Grained Contamination Detection in Code LLMs",
+      "authors": [
+        {
+          "name": "Yi-Feng Di",
+          "id": "2135002184"
+        },
+        {
+          "name": "Xu-Liang Huang",
+          "id": "2323899290"
+        },
+        {
+          "name": "Tian-Yi Zhang",
+          "id": "2172009562"
+        }
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "score": 0.9653958038904938,
+      "abstract": "Data contamination is a known threat to the reliability of model evaluation. However, it remains underexplored in code large language models (LLMs), where contamination often goes beyond exact duplication. We present TRACER, a semantic-aware framework for fine-grained code contamination detection. TRACER models contamination using three levels of semantic overlap - Functionally Identical, Nearly Identical, and Shared Logic - and detects them through a coarse-to-fine pipeline. We also introduce the first benchmark for fine-grained code contamination detection, spanning three widely used benchmarks and three representative post-training datasets. TRACER achieves strong and consistent performance across multiple LLM backbones, with GPT-5 reaching an F1 score of 0.91 in fine-grained detection. In the binary setting, TRACER attains an F1 of 0.92, outperforming existing methods by 42%-217%. We further conduct ablation studies and error analysis to assess the contributions of individual components in TRACER.",
+      "corpusId": 288669632,
+      "url": "https://arxiv.org/pdf/2605.24079.pdf"
+    },
+    {
+      "title": "Information-Guided Identification of Training Data Imprint in (Proprietary) Large Language Models",
+      "authors": [
+        {
+          "name": "Abhilasha Ravichander",
+          "id": "3023068"
+        },
+        {
+          "name": "Jillian R. Fisher",
+          "id": "33772445"
+        },
+        {
+          "name": "Taylor Sorensen",
+          "id": "122436831"
+        },
+        {
+          "name": "Ximing Lu",
+          "id": "50085131"
+        },
+        {
+          "name": "Maria Antoniak",
+          "id": "2266838583"
+        },
+        {
+          "name": "Bill Yuchen Lin",
+          "id": "2273918810"
+        },
+        {
+          "name": "Niloofar Mireshghallah",
+          "id": "2254272878"
+        },
+        {
+          "name": "Chandra Bhagavatula",
+          "id": "1857797"
+        },
+        {
+          "name": "Yejin Choi",
+          "id": "2266363632"
+        }
+      ],
+      "year": 2025,
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "score": 0.9652867426354085,
+      "abstract": "High-quality training data has proven crucial for developing performant large language models (LLMs). However, commercial LLM providers disclose few, if any, details about the data used for training. This lack of transparency creates multiple challenges: it limits external oversight and inspection of LLMs for issues such as copyright infringement, it undermines the agency of data authors, and it hinders scientific research on critical issues such as data contamination and data selection. How can we recover what training data is known to LLMs? In this work, we demonstrate a new method to identify training data known to proprietary LLMs like GPT-4 without requiring any access to model weights or token probabilities, by using information-guided probes. Our work builds on a key observation: text passages with high surprisal are good search material for memorization probes. By evaluating a model's ability to successfully reconstruct high-surprisal tokens in text, we can identify a surprising number of texts memorized by LLMs.",
+      "corpusId": 277065772,
+      "url": "https://arxiv.org/pdf/2503.12072.pdf"
+    },
+    {
+      "title": "LessLeak-Bench: A First Investigation of Data Leakage in LLMs Across 83 Software Engineering Benchmarks",
+      "authors": [
+        {
+          "name": "Xin Zhou",
+          "id": "2345128698"
+        },
+        {
+          "name": "Martin Weyssow",
+          "id": "1820831988"
+        },
+        {
+          "name": "Ratnadira Widyasari",
+          "id": "2008294024"
+        },
+        {
+          "name": "Ting Zhang",
+          "id": "2316106469"
+        },
+        {
+          "name": "Jun-Da He",
+          "id": "2158107537"
+        },
+        {
+          "name": "Yunbo Lyu",
+          "id": "2106557694"
+        },
+        {
+          "name": "Jianming Chang",
+          "id": "2276487451"
+        },
+        {
+          "name": "Beiqi Zhang",
+          "id": "2157053934"
+        },
+        {
+          "name": "Dan Huang",
+          "id": "2358045663"
+        },
+        {
+          "name": "David Lo",
+          "id": "2291965017"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9647650274536773,
+      "abstract": "Large Language Models (LLMs) are widely utilized in software engineering (SE) tasks, such as code generation and automated program repair. However, their reliance on extensive and often undisclosed pre-training datasets raises significant concerns about data leakage, where the evaluation benchmark data is unintentionally ``seen'' by LLMs during the model's construction phase. The data leakage issue could largely undermine the validity of LLM-based research and evaluations. Despite the increasing use of LLMs in the SE community, there is no comprehensive study that assesses the extent of data leakage in SE benchmarks for LLMs yet. To address this gap, this paper presents the first large-scale analysis of data leakage in 83 SE benchmarks concerning LLMs. Our results show that in general, data leakage in SE benchmarks is minimal, with average leakage ratios of only 4.8\\%, 2.8\\%, and 0.7\\% for Python, Java, and C/C++ benchmarks, respectively. However, some benchmarks exhibit relatively higher leakage ratios, which raises concerns about their bias in evaluation. For instance, QuixBugs and BigCloneBench have leakage ratios of 100.0\\% and 55.7\\%, respectively. Furthermore, we observe that data leakage has a substantial impact on LLM evaluation. We also identify key causes of high data leakage, such as the direct inclusion of benchmark data in pre-training datasets and the use of coding platforms like LeetCode for benchmark construction. To address the data leakage, we introduce \\textbf{LessLeak-Bench}, a new benchmark that removes leaked samples from the 83 SE benchmarks, enabling more reliable LLM evaluations in future research. Our study enhances the understanding of data leakage in SE benchmarks and provides valuable insights for future research involving LLMs in SE.",
+      "corpusId": 276250274,
+      "url": "https://arxiv.org/pdf/2502.06215.pdf"
+    },
+    {
+      "title": "Evaluation of LLMs in Speech is Often Flawed: Test Set Contamination in Large Language Models for Speech Recognition",
+      "authors": [
+        {
+          "name": "Yuan Tseng",
+          "id": "2373877"
+        },
+        {
+          "name": "Titouan Parcollet",
+          "id": "2257033819"
+        },
+        {
+          "name": "Rogier van Dalen",
+          "id": "1757921"
+        },
+        {
+          "name": "Shu-Cong Zhang",
+          "id": "2116135783"
+        },
+        {
+          "name": "Sourav Bhattacharya",
+          "id": "2231962641"
+        }
+      ],
+      "year": 2025,
+      "venue": "Automatic Speech Recognition & Understanding",
+      "score": 0.9644275186085045,
+      "abstract": "Recent work suggests that large language models (LLMs) can improve performance of speech tasks compared to existing systems. To support their claims, results on LibriSpeech and Common Voice are often quoted. However, this work finds that a substantial amount of the LibriSpeech and Common Voice evaluation sets appear in public LLM pretraining corpora. This calls into question the reliability of findings drawn from these two datasets. To measure contamination impact, LLMs trained with/without contamination are compared. A contaminated LLM is more likely to generate test sentences it has seen during training. Then, speech recognisers based on LLMs are compared. They show only subtle error rate differences if the LLM is contaminated, but assign significantly higher probabilities to transcriptions seen during LLM training. Results show that LLM outputs can be biased by tiny amounts of data contamination, highlighting the importance of evaluating LLM-based speech systems with held-out data.",
+      "corpusId": 278959239,
+      "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11434665"
+    },
+    {
+      "title": "Recent Advances in Large Langauge Model Benchmarks against Data Contamination: From Static to Dynamic Evaluation",
+      "authors": [
+        {
+          "name": "Si-Min Chen",
+          "id": "2347695427"
+        },
+        {
+          "name": "Yiming Chen",
+          "id": "2188651547"
+        },
+        {
+          "name": "Zexin Li",
+          "id": "2109967407"
+        },
+        {
+          "name": "Yi-Fan Jiang",
+          "id": "2482876993"
+        },
+        {
+          "name": "Zhong-Wei Wan",
+          "id": "2347120431"
+        },
+        {
+          "name": "Yixin He",
+          "id": "2347348468"
+        },
+        {
+          "name": "De-Zhi Ran",
+          "id": "2038503437"
+        },
+        {
+          "name": "Tianle Gu",
+          "id": "2347092305"
+        },
+        {
+          "name": "Hai-Zhou Li",
+          "id": "2287269266"
+        },
+        {
+          "name": "Tao Xie",
+          "id": "2304599644"
+        },
+        {
+          "name": "Baishakhi Ray",
+          "id": "2347039050"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.963410738895809,
+      "abstract": "Data contamination has received increasing attention in the era of large language models (LLMs) due to their reliance on vast Internet-derived training corpora. To mitigate the risk of potential data contamination, LLM benchmarking has undergone a transformation from static to dynamic benchmarking. In this work, we conduct an in-depth analysis of existing static to dynamic benchmarking methods aimed at reducing data contamination risks. We first examine methods that enhance static benchmarks and identify their inherent limitations. We then highlight a critical gap-the lack of standardized criteria for evaluating dynamic benchmarks. Based on this observation, we propose a series of optimal design principles for dynamic benchmarking and analyze the limitations of existing dynamic benchmarks. This survey provides a concise yet comprehensive overview of recent advancements in data contamination research, offering valuable insights and a clear guide for future research efforts. We maintain a GitHub repository to continuously collect both static and dynamic benchmarking methods for LLMs. The repository can be found at this link.",
+      "corpusId": 276580336,
+      "url": "https://arxiv.org/pdf/2502.17521.pdf"
+    },
+    {
+      "title": "DyePack: Provably Flagging Test Set Contamination in LLMs Using Backdoors",
+      "authors": [
+        {
+          "name": "Yize Cheng",
+          "id": "2363633161"
+        },
+        {
+          "name": "Wen-Xiao Wang",
+          "id": "2249847757"
+        },
+        {
+          "name": "Mazda Moayeri",
+          "id": "104644443"
+        },
+        {
+          "name": "S. Feizi",
+          "id": "34389431"
+        }
+      ],
+      "year": 2025,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9632262121644463,
+      "abstract": "Open benchmarks are essential for evaluating and advancing large language models, offering reproducibility and transparency. However, their accessibility makes them likely targets of test set contamination. In this work, we introduce DyePack, a framework that leverages backdoor attacks to identify models that used benchmark test sets during training, without requiring access to the loss, logits, or any internal details of the model. Like how banks mix dye packs with their money to mark robbers, DyePack mixes backdoor samples with the test data to flag models that trained on it. We propose a principled design incorporating multiple backdoors with stochastic targets, enabling exact false positive rate (FPR) computation when flagging every model. This provably prevents false accusations while providing strong evidence for every detected case of contamination. We evaluate DyePack on five models across three datasets, covering both multiple-choice and open-ended generation tasks. For multiple-choice questions, it successfully detects all contaminated models with guaranteed FPRs as low as 0.000073% on MMLU-Pro and 0.000017% on Big-Bench-Hard using eight backdoors. For open-ended generation tasks, it generalizes well and identifies all contaminated models on Alpaca with a guaranteed false positive rate of just 0.127% using six backdoors.",
+      "corpusId": 278997140,
+      "url": "https://arxiv.org/pdf/2505.23001.pdf"
+    },
+    {
+      "title": "AdEval: Alignment-based Dynamic Evaluation to Mitigate Data Contamination in Large Language Models",
+      "authors": [
+        {
+          "name": "Fan Yang",
+          "id": "2303618719"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9629507993441709,
+      "abstract": "As Large Language Models (LLMs) are pre-trained on ultra-large-scale corpora, the problem of data contamination is becoming increasingly serious, and there is a risk that static evaluation benchmarks overestimate the performance of LLMs. To address this, this paper proposes a dynamic data evaluation method called AdEval (Alignment-based Dynamic Evaluation). AdEval first extracts knowledge points and main ideas from static datasets to achieve dynamic alignment with the core content of static benchmarks, and by avoiding direct reliance on static datasets, it inherently reduces the risk of data contamination from the source. It then obtains background information through online searches to generate detailed descriptions of the knowledge points. Finally, it designs questions based on Bloom's cognitive hierarchy across six dimensions-remembering, understanding, applying, analyzing, evaluating, and creating to enable multi-level cognitive assessment. Additionally, AdEval controls the complexity of dynamically generated datasets through iterative question reconstruction. Experimental results on multiple datasets show that AdEval effectively alleviates the impact of data contamination on evaluation results, solves the problems of insufficient complexity control and single-dimensional evaluation, and improves the fairness, reliability and diversity of LLMs evaluation.",
+      "corpusId": 275906726,
+      "url": "https://arxiv.org/pdf/2501.13983.pdf"
+    },
+    {
+      "title": "Towards Contamination Resistant Benchmarks",
+      "authors": [
+        {
+          "name": "Rahmatullah Musawi",
+          "id": "2360706877"
+        },
+        {
+          "name": "Sheng Lu",
+          "id": "2237947104"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9628639749298676,
+      "abstract": "The rapid development of large language models (LLMs) has transformed the landscape of natural language processing. Evaluating LLMs properly is crucial for understanding their potential and addressing concerns such as safety. However, LLM evaluation is confronted by various factors, among which contamination stands out as a key issue that undermines the reliability of evaluations. In this work, we introduce the concept of contamination resistance to address this challenge. We propose a benchmark based on Caesar ciphers (e.g.,\"ab\"to\"bc\"when the shift is 1), which, despite its simplicity, is an excellent example of a contamination resistant benchmark. We test this benchmark on widely used LLMs under various settings, and we find that these models struggle with this benchmark when contamination is controlled. Our findings reveal issues in current LLMs and raise important questions regarding their true capabilities. Our work contributes to the development of contamination resistant benchmarks, enabling more rigorous LLM evaluation and offering insights into the true capabilities and limitations of LLMs.",
+      "corpusId": 278535373,
+      "url": "https://arxiv.org/pdf/2505.08389.pdf"
+    },
+    {
+      "title": "RN-F: A Novel Approach for Mitigating Contaminated Data in Large Language Models",
+      "authors": [
+        {
+          "name": "Le Vu Anh",
+          "id": "2367514856"
+        },
+        {
+          "name": "D. Nguyen",
+          "id": "2365441012"
+        },
+        {
+          "name": "Phi Long Nguyen",
+          "id": "2391552102"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9628608873298677,
+      "abstract": "Large Language Models (LLMs) have become foundational in modern artificial intelligence, powering a wide range of applications from code generation and virtual assistants to scientific research and enterprise automation. However, concerns about data contamination--where test data overlaps with training data--have raised serious questions about the reliability of these applications. Despite awareness of this issue, existing methods fall short in effectively identifying or mitigating contamination. In this paper, we propose Residual-Noise Fingerprinting (RN-F), a novel framework for detecting contaminated data in LLMs. RN-F is a single-pass, gradient-free detection method that leverages residual signal patterns without introducing additional floating-point operations. Our approach is lightweight, model-agnostic, and efficient. We evaluate RN-F on multiple LLMs across various contaminated datasets and show that it consistently outperforms existing state-of-the-art methods, achieving performance improvements of up to 10.5% in contamination detection metrics.",
+      "corpusId": 278769605,
+      "url": "https://arxiv.org/pdf/2505.13249.pdf"
+    },
+    {
+      "title": "Both Text and Images Leaked! A Systematic Analysis of Data Contamination in Multimodal LLM",
+      "authors": [
+        {
+          "name": "Dingjie Song",
+          "id": "1610927763"
+        },
+        {
+          "name": "Sicheng Lai",
+          "id": "2329375695"
+        },
+        {
+          "name": "Ming-Xuan Wang",
+          "id": "2336245084"
+        },
+        {
+          "name": "Shu-Nian Chen",
+          "id": "2267023659"
+        },
+        {
+          "name": "Li-Chao Sun",
+          "id": "2329521766"
+        },
+        {
+          "name": "Ben-You Wang",
+          "id": "2267007505"
+        }
+      ],
+      "year": 2024,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.9622649982429586,
+      "abstract": "The rapid advancement of multimodal large language models (MLLMs) has significantly enhanced performance across benchmarks. However, data contamination-unintentional memorization of benchmark data during model training-poses critical challenges for fair evaluation. Existing detection methods for unimodal large language models (LLMs) are inadequate for MLLMs due to multimodal data complexity and multi-phase training. We systematically analyze multimodal data contamination using our analytical framework, MM-Detect, which defines two contamination categories-unimodal and cross-modal-and effectively quantifies contamination severity across multiple-choice and caption-based Visual Question Answering tasks. Evaluations on twelve MLLMs and five benchmarks reveal significant contamination, particularly in proprietary models and older benchmarks. Crucially, contamination sometimes originates during unimodal pre-training rather than solely from multimodal fine-tuning. Our insights refine contamination understanding, guiding evaluation practices and improving multimodal model reliability.",
+      "corpusId": 281421143,
+      "url": "https://arxiv.org/pdf/2411.03823.pdf"
+    },
+    {
+      "title": "A Little Leak Will Sink a Great Ship: Survey of Transparency for Large Language Models from Start to Finish",
+      "authors": [
+        {
+          "name": "Masahiro Kaneko",
+          "id": "2318902458"
+        },
+        {
+          "name": "Timothy Baldwin",
+          "id": "2279750038"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.9620188521733399,
+      "abstract": "Large Language Models (LLMs) are trained on massive web-crawled corpora. This poses risks of leakage, including personal information, copyrighted texts, and benchmark datasets. Such leakage leads to undermining human trust in AI due to potential unauthorized generation of content or overestimation of performance. We establish the following three criteria concerning the leakage issues: (1) leakage rate: the proportion of leaked data in training data, (2) output rate: the ease of generating leaked data, and (3) detection rate: the detection performance of leaked versus non-leaked data. Despite the leakage rate being the origin of data leakage issues, it is not understood how it affects the output rate and detection rate. In this paper, we conduct an experimental survey to elucidate the relationship between the leakage rate and both the output rate and detection rate for personal information, copyrighted texts, and benchmark data. Additionally, we propose a self-detection approach that uses few-shot learning in which LLMs detect whether instances are present or absent in their training data, in contrast to previous methods that do not employ explicit learning. To explore the ease of generating leaked information, we create a dataset of prompts designed to elicit personal information, copyrighted text, and benchmarks from LLMs. Our experiments reveal that LLMs produce leaked information in most cases despite less such data in their training set. This indicates even small amounts of leaked data can greatly affect outputs. Our self-detection method showed superior performance compared to existing detection methods.",
+      "corpusId": 268680973,
+      "url": "https://arxiv.org/pdf/2403.16139.pdf"
+    },
+    {
+      "title": "Data Laundering: Artificially Boosting Benchmark Results through Knowledge Distillation",
+      "authors": [
+        {
+          "name": "J. Mansurov",
+          "id": "2218861055"
+        },
+        {
+          "name": "Akhmed Sakip",
+          "id": "2204880448"
+        },
+        {
+          "name": "Alham Fikri Aji",
+          "id": "8129718"
+        }
+      ],
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "score": 0.9613654868441812,
+      "abstract": "In this paper, we show that knowledge distillation can be subverted to manipulate language model benchmark scores, revealing a critical vulnerability in current evaluation practices. We introduce\"Data Laundering,\"a process that enables the covert transfer of benchmark-specific knowledge through seemingly legitimate intermediate training steps. Through extensive experiments with a 2-layer BERT student model, we show how this approach can achieve substantial improvements in benchmark accuracy (up to 75\\% on GPQA) without developing genuine reasoning capabilities. Notably, this method can be exploited intentionally or even unintentionally, as researchers may inadvertently adopt this method and inflate scores without realising the implications. While our findings demonstrate the effectiveness of this technique, we present them as a cautionary tale highlighting the urgent need for more robust evaluation methods in AI. This work aims to contribute to the ongoing discussion about evaluation integrity in AI development and the need for benchmarks that more accurately reflect true model capabilities. The code is available at https://github.com/mbzuai-nlp/data_laundering.",
+      "corpusId": 274965232,
+      "url": "https://arxiv.org/pdf/2412.15255.pdf"
+    },
+    {
+      "title": "Had Enough of Experts? Quantitative Knowledge Retrieval From Large Language Models",
+      "authors": [
+        {
+          "name": "David Antony Selby",
+          "id": "145963454"
+        },
+        {
+          "name": "Yuichiro Iwashita",
+          "id": "2283840695"
+        },
+        {
+          "name": "Kai Spriestersbach",
+          "id": "2283841740"
+        },
+        {
+          "name": "Mohammad Saad",
+          "id": "2393926902"
+        },
+        {
+          "name": "Dennis Bappert",
+          "id": "2283841957"
+        },
+        {
+          "name": "Archana Warrier",
+          "id": "2283841342"
+        },
+        {
+          "name": "Sumantrak Mukherjee",
+          "id": "2279823626"
+        },
+        {
+          "name": "Koichi Kise",
+          "id": "2283841638"
+        },
+        {
+          "name": "S. Vollmer",
+          "id": "2279750611"
+        }
+      ],
+      "year": 2024,
+      "venue": "Stat",
+      "score": 0.9611693223021459,
+      "abstract": "Large language models (LLMs) have been extensively studied for their ability to generate convincing natural language sequences; however, their utility for quantitative information retrieval is less well understood. Here, we explore the feasibility of LLMs as a mechanism for quantitative knowledge retrieval to aid two data analysis tasks: elicitation of prior distributions for Bayesian models and imputation of missing data. We introduce a framework that leverages LLMs to enhance Bayesian workflows by eliciting expert‐like prior knowledge and imputing missing data. Tested on diverse datasets, this approach can improve predictive accuracy and reduce data requirements, offering significant potential in healthcare, environmental science and engineering applications. We discuss the implications and challenges of treating LLMs as ‘experts’.",
+      "corpusId": 267627030,
+      "url": "https://doi.org/10.1002/sta4.70054"
+    },
+    {
+      "title": "LogProber: Disentangling confidence from contamination in LLM responses",
+      "authors": [
+        {
+          "name": "Nicolas Yax",
+          "id": "2238327629"
+        },
+        {
+          "name": "P. Oudeyer",
+          "id": "1720664"
+        },
+        {
+          "name": "Stefano Palminteri",
+          "id": "2281636929"
+        }
+      ],
+      "year": 2024,
+      "venue": "unknown",
+      "score": 0.9605632591793334,
+      "abstract": "In machine learning, contamination refers to situations where testing data leak into the training set. The issue is particularly relevant for the evaluation of the performance of Large Language Models (LLMs), which are generally trained on gargantuan, and generally opaque, corpora of text scraped from the world wide web. Developing tools to detect contamination is therefore crucial to be able to fairly and properly track the evolution of the performance of LLMs. To date, only a few recent studies have attempted to address the issue of quantifying and detecting contamination in short text sequences, such as those commonly found in benchmarks. However, these methods have limitations that can sometimes render them impractical. In the present paper, we introduce LogProber, a novel, efficient algorithm that we show to be able to detect contamination in a black box setting that tries to tackle some of these drawbacks by focusing on the familiarity with the question rather than the answer. Here, we explore the properties of the proposed method in comparison with concurrent approaches, identify its advantages and limitations, and illustrate how different forms of contamination can go undetected depending on the design of the detection algorithm.",
+      "corpusId": 271957208,
+      "url": "https://arxiv.org/pdf/2408.14352.pdf"
+    },
+    {
+      "title": "CLEAN-EVAL: Clean Evaluation on Contaminated Large Language Models",
+      "authors": [
+        {
+          "name": "Wen-Hong Zhu",
+          "id": "2261473892"
+        },
+        {
+          "name": "Hong-ping Hao",
+          "id": "37149808"
+        },
+        {
+          "name": "Zhiwei He",
+          "id": "2264503486"
+        },
+        {
+          "name": "Yun-Ze Song",
+          "id": "2256682106"
+        },
+        {
+          "name": "Yue-Yang Jiao",
+          "id": "2381246735"
+        },
+        {
+          "name": "Yu-Meng Zhang",
+          "id": "2266806630"
+        },
+        {
+          "name": "Han-Xu Hu",
+          "id": "2254179604"
+        },
+        {
+          "name": "Yiran Wei",
+          "id": "2267022201"
+        },
+        {
+          "name": "Rui Wang",
+          "id": "2261476238"
+        },
+        {
+          "name": "Hongyuan Lu",
+          "id": "2247882414"
+        }
+      ],
+      "year": 2023,
+      "venue": "NAACL-HLT",
+      "score": 0.9595610563353605,
+      "abstract": "We are currently in an era of fierce competition among various large language models (LLMs) continuously pushing the boundaries of benchmark performance. However, genuinely assessing the capabilities of these LLMs has become a challenging and critical issue due to potential data contamination, and it wastes dozens of time and effort for researchers and engineers to download and try those contaminated models. To save our precious time, we propose a novel and useful method, Clean-Eval, which mitigates the issue of data contamination and evaluates the LLMs in a cleaner manner. Clean-Eval employs an LLM to paraphrase and back-translate the contaminated data into a candidate set, generating expressions with the same meaning but in different surface forms. A semantic detector is then used to filter the generated low-quality samples to narrow down this candidate set. The best candidate is finally selected from this set based on the BLEURT score. According to human assessment, this best candidate is semantically similar to the original contamination data but expressed differently. All candidates can form a new benchmark to evaluate the model. Our experiments illustrate that Clean-Eval substantially restores the actual evaluation results on contaminated LLMs under both few-shot learning and fine-tuning scenarios.",
+      "corpusId": 265213054,
+      "url": "https://arxiv.org/pdf/2311.09154.pdf"
+    },
+    {
+      "title": "How Contaminated Is Your Benchmark? Quantifying Dataset Leakage in Large Language Models with Kernel Divergence",
+      "authors": [
+        {
+          "name": "Hyeong Kyu Choi",
+          "id": "2162122419"
+        },
+        {
+          "name": "Maxim Khanov",
+          "id": "2282532776"
+        },
+        {
+          "name": "Hong-Xin Wei",
+          "id": "2115312735"
+        },
+        {
+          "name": "Yi-Xuan Li",
+          "id": "2300129169"
+        }
+      ],
+      "year": 2025,
+      "venue": "International Conference on Machine Learning",
+      "score": 0.9574967521980393,
+      "abstract": "Dataset contamination, where evaluation datasets overlap with pre-training corpora, inflates performance metrics and undermines the reliability of model evaluations. Measuring dataset contamination thus becomes essential to ensure that performance evaluations genuinely reflect a model's ability to generalize to unseen data, rather than relying on memorized examples. To address this problem, we propose Kernel Divergence Score (KDS), a novel method that evaluates dataset contamination by computing the divergence between the kernel similarity matrix of sample embeddings, before and after fine-tuning on the benchmark dataset. Leveraging the insight that fine-tuning affects unseen samples more significantly than seen ones, KDS provides a reliable measure of contamination. Through extensive experiments on controlled contamination scenarios, KDS demonstrates a near-perfect correlation with contamination levels and outperforms existing baselines. Additionally, we perform comprehensive ablation studies to analyze the impact of key design choices, providing deeper insights into the components and effectiveness of KDS. These ablations highlight the importance of leveraging fine-grained kernel-based information and confirm the reliability of the proposed framework across diverse datasets and settings. Code is released in https://github.com/deeplearning-wisc/kernel-divergence-score.",
+      "corpusId": 276094401,
+      "url": "https://arxiv.org/pdf/2502.00678.pdf"
+    },
+    {
+      "title": "Pretraining Data Exposure in Large Language Models: A Survey of Membership Inference, Data Contamination, and Security Implications",
+      "authors": [
+        {
+          "name": "Zi-Yi Tong",
+          "id": "2372259855"
+        },
+        {
+          "name": "Fei-Fei Sun",
+          "id": "2374093150"
+        },
+        {
+          "name": "Le-Minh Nguyen",
+          "id": "2343704366"
+        }
+      ],
+      "year": 2026,
+      "venue": "International Conference on Applications of Natural Language to Data Bases",
+      "score": 0.9550659111624866,
+      "abstract": "Large Language Models (LLMs) have become the predominant paradigm in NLP, advancing both research and industry. As model sizes and pretraining data grow, concerns about Pretraining Data Exposure (PDE) increase due to the scale and opacity of training datasets. PDE refers to determining whether specific data appeared in an LLM's pretraining corpus. It is critical for ensuring evaluation integrity and protecting privacy, intersecting two key areas: data contamination and membership inference. Though conceptually related, these areas have often been studied in isolation. This paper offers the first unified survey of both under the PDE framework. We formalize PDE across exposure levels, review attack and defense methods, synthesize empirical findings, and highlight open challenges and future research directions.",
+      "corpusId": 280090331,
+      "url": "https://arxiv.org/pdf/2605.26133.pdf"
+    },
+    {
+      "title": "To What Extent Is LLM Performance on Multiple-Choice Questions Driven by Data Leakage? A Case Study with Contamination-Controlled Spanish Undergraduate Exams",
+      "authors": [
+        {
+          "name": "Eva Sánchez-Salido",
+          "id": "2326306397"
+        },
+        {
+          "name": "Adrián Ghajari",
+          "id": "2219484834"
+        },
+        {
+          "name": "Guillermo Marco",
+          "id": "2261750066"
+        },
+        {
+          "name": "Julio Gonzalo",
+          "id": "2309178337"
+        },
+        {
+          "name": "Jesús Abizanda",
+          "id": "2438503341"
+        },
+        {
+          "name": "Roser Morante",
+          "id": "2238018190"
+        },
+        {
+          "name": "Alejandro Benito-Santos",
+          "id": "1403581049"
+        },
+        {
+          "name": "Laura Plaza",
+          "id": "2062871058"
+        },
+        {
+          "name": "Jorge Carrillo-de-Albornoz",
+          "id": "1410230608"
+        },
+        {
+          "name": "V. Fresno",
+          "id": "69004397"
+        },
+        {
+          "name": "Enrique Amigó",
+          "id": "2066495445"
+        },
+        {
+          "name": "A. Fernández-García",
+          "id": "81843247"
+        }
+      ],
+      "year": 2026,
+      "venue": "Inteligencia Artif.",
+      "score": 0.9549777684143034,
+      "abstract": "The performance of Large Language Models (LLMs) on multiple-choice university-level exam benchmarks such as MMLU is often reported as highly competitive; however, such results raise persistent concerns regarding contamination of public datasets, English-centric bias, and over-reliance on aggregate accuracy as the primary evaluation signal. In particular, the widespread public availability of evaluation data makes it difficult to disentangle genuine generalization from memorization of seen content, while offering limited insight into models’ abilities on culturally grounded assessments beyond English. To address these issues, we introduce lunes (Leakage-controlled Undergraduate National Exams of Spain), a new benchmark of 11,881 multiple-choice questions drawn from official final-year undergraduate exams in Spanish, covering 104 courses across 22 degree programs. The dataset has been rigorously verified to exhibit minimal public web exposure through a combination of automated web search and manual inspection, which enables evaluation under minimal contamination conditions in a non-English, country-specific academic setting. Our results show that (i) LLMs retain strong performance on general knowledge and factual questions, even in the absence of web-accessible training data, suggesting that contamination alone does not explain their success on public benchmarks; (ii) however, their performance degrades substantially on culturally grounded and country-specific content, particularly in domains such as Spanish law, economy, and social structure. Remarkably, models consistently perform better on Anglo-centric content than on Spain-specific material even when answering in Spanish, suggesting that the bottleneck lies in culturally grounded knowledge rather than in language skills per se. A question-level error analysis further reveals that these failures reflect systematic gaps in local institutional, legal, and geographical knowledge, even for high-resource languages such as Spanish, that aggregate metrics systematically obscure.",
+      "corpusId": 288638861,
+      "url": "https://pdfs.semanticscholar.org/2143/4fc96030913506b0bf24fe389381ff151789.pdf"
+    },
+    {
+      "title": "MMBench-Live: A Continuously Evolving Benchmark for Multimodal Models",
+      "authors": [
+        {
+          "name": "Yuan-Zhi Liu",
+          "id": "2317039087"
+        },
+        {
+          "name": "Shousheng Zhao",
+          "id": "2446863057"
+        },
+        {
+          "name": "Bo Zhou",
+          "id": "2443233907"
+        },
+        {
+          "name": "Kong-Ming Liang",
+          "id": "2385425499"
+        },
+        {
+          "name": "Zhan-Yu Ma",
+          "id": "2268678016"
+        }
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "score": 0.8070035460386772,
+      "abstract": "Evaluation benchmarks are essential for assessing vision-language models (VLMs), but most multimodal benchmarks are static, making them vulnerable to temporal staleness, data contamination, and costly maintenance. We present MMBench-Live, a continuously evolving multimodal benchmark built by a multi-agent-driven automated pipeline. Our framework treats benchmark evolution as task-guided dataset construction, integrating structured benchmark specification, feedback-controlled real-time data acquisition, and verifiable QA generation with executable reasoning. To maintain cross-version comparability, we introduce a distribution-consistent update strategy that extracts task-related visual patterns from the original benchmark to guide data collection and filtering. Instantiated from MMBench, MMBench-Live contains 5.9K newly generated evaluation instances with a high answer correctness rate, while each update costs about USD 30 and takes 1-2 hours. Extensive evaluations show that MMBench-Live preserves stable model rankings, maintains semantic alignment with the original benchmark, and exhibits weaker contamination-related memorization signals, suggesting a practical and scalable paradigm for sustainable multimodal benchmark evolution. The project is available at https://github.com/PRIS-CV/MMBench-Live.",
+      "corpusId": 289749611,
+      "url": "https://arxiv.org/pdf/2607.01813.pdf"
+    },
+    {
+      "title": "Examining the robustness of LLM evaluation to the distributional assumptions of benchmarks",
+      "authors": [
+        {
+          "name": "Melissa Ailem",
+          "id": "2298758086"
+        },
+        {
+          "name": "Katerina Marazopoulou",
+          "id": "3118420"
+        },
+        {
+          "name": "Charlotte Siska",
+          "id": "2364686196"
+        },
+        {
+          "name": "James Bono",
+          "id": "2329094525"
+        }
+      ],
+      "year": 2024,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "score": 0.7367326693234965,
+      "abstract": "Benchmarks have emerged as the central approach for evaluating Large Language Models (LLMs). The research community often relies on a model's average performance across the test prompts of a benchmark to evaluate the model's performance. This is consistent with the assumption that the test prompts within a benchmark represent a random sample from a real-world distribution of interest. We note that this is generally not the case; instead, we hold that the distribution of interest varies according to the specific use case. We find that (1) the correlation in model performance across test prompts is non-random, (2) accounting for correlations across test prompts can change model rankings on major benchmarks, (3) explanatory factors for these correlations include semantic similarity and common LLM failure points.",
+      "corpusId": 269430693,
+      "url": "https://arxiv.org/pdf/2404.16966.pdf"
+    }
+  ]
+}
